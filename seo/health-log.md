@@ -8,3 +8,13 @@
 - GSC: `sites` list returns `{}` for agent-ops-ga SA: property not shared with the service account. Page-2 / low-CTR work skipped (tracked MEN-190).
 - Fixed this run: nothing (no FATAL/REVENUE defect).
 - Left (top): 1) grant GSC access to agent-ops-ga@qrodesk.iam.gserviceaccount.com; 2) E1 title shortening once GSC exists; 3) seo-crawl apostrophe description bug; 4) thin support/impressum (low value).
+
+## 2026-11-30 (MEN-1518)
+- Crawl `bin/seo-crawl https://getvoyagelog.app`: 413 URLs (+70, MEN-1479 guides). FATAL 0 · REVENUE 3 (THIN 2, DUPLICATE DESCRIPTION 1) · FLUFF 135 (TITLE 117, DESCRIPTION 18).
+- New vs last week: DUPLICATE DESCRIPTION 1 is a false positive (two `tr` Netherlands guides, both cut at `Hollanda'`; live descriptions differ). TITLE +9, DESCRIPTION +6 follow the new URLs.
+- REVENUE THIN: `/support/` (58 words), `/impressum/` (46 words): legal/contact pages, left as is.
+- FLUFF DESCRIPTION 18: 16 false positives from the crawler's apostrophe bug (live meta 148-164 chars); `zh/blog` (35, CJK) and `impressum` (45) are fine. Crawler fix filed in agent-ops.
+- FLUFF TITLE 117: 71-81 chars incl. ` | VoyageLog`. Experiment E1; needs GSC CTR data first, not changed.
+- GSC: `sites` list returns `{}` for agent-ops-ga SA: property not shared. Page-2 / low-CTR work skipped (MEN-190).
+- Fixed this run: nothing (no real FATAL/REVENUE defect).
+- Left (top): 1) grant GSC access to agent-ops-ga@qrodesk.iam.gserviceaccount.com; 2) E1 title shortening once GSC exists; 3) seo-crawl apostrophe bug; 4) thin support/impressum (low value).
