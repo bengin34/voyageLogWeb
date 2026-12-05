@@ -1,6 +1,6 @@
 ---
 title: "Suécia no inverno: Estocolmo ou Lapônia sueca"
-description: "Suécia no inverno: escolha entre Estocolmo e a Lapônia sueca com um placar simples, âncoras cobertas e um plano honesto para os dias de mau tempo."
+description: "Suécia no inverno: escolha entre Estocolmo e a Lapônia sueca com um placar simples, programas em locais fechados e um plano honesto para os dias de mau tempo."
 date: 2026-12-05
 updated: 2026-12-05
 lang: pt

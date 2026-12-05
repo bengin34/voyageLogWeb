@@ -1,6 +1,6 @@
 ---
 title: "Zweden in de winter: Stockholm of Zweeds Lapland"
-description: "Zweden in de winter: kies een stedentrip Stockholm of een reis naar Zweeds Lapland, met een vergelijking, binnenankers en een eerlijk slechtweerplan."
+description: "Zweden in de winter: kies een stedentrip Stockholm of een reis naar Zweeds Lapland, met een vergelijking, vaste plannen voor binnen en een eerlijk slechtweerplan."
 date: 2026-12-05
 updated: 2026-12-05
 lang: nl
@@ -85,7 +85,7 @@ Fika, de pauze met koffie en gebak, is een vanzelfsprekende manier om op te warm
 
 ## Rondreizen in Stockholm
 
-Het openbaar vervoer bestaat uit metro, tram, bus en een aantal veerboten. Meerdere metrostations zijn versierd met schilderingen en uitgehouwen rotswanden, wat op een natte dag een soort gratis wandeling binnen oplevert. Zoek de actuele ticketregels op voordat je instapt.
+Het openbaar vervoer bestaat uit metro, tram, bus en een aantal veerboten. Meerdere metrostations zijn versierd met schilderingen en uitgehouwen rotswanden, wat op een natte dag een soort wandeling binnen oplevert. Zoek de actuele ticketregels op voordat je instapt.
 
 Bij droog weer is het prettig wandelen tussen de eilanden. Bruggen vangen veel wind, dus houd een alternatief met het openbaar vervoer in gedachten. Ga niet op bevroren water, tenzij de lokale autoriteiten zeggen dat het veilig is en je met iemand bent die het kent.
 

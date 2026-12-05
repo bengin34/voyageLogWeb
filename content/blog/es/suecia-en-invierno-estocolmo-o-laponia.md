@@ -85,9 +85,9 @@ La fika, la pausa de café y bollo, es una forma natural de entrar en calor. Pon
 
 ## Moverse por Estocolmo
 
-La red pública combina metro, tranvías, autobuses y algunos ferris. Varias estaciones de metro están decoradas con pinturas y roca esculpida, lo que da para una especie de paseo gratuito bajo techo en un día de lluvia. Consulta las normas de billetes vigentes antes de subir.
+La red pública combina metro, tranvías, autobuses y algunos ferris. Varias estaciones de metro están decoradas con pinturas y roca esculpida, lo que da para una especie de paseo bajo techo en un día de lluvia. Consulta las normas de billetes vigentes antes de subir.
 
-Cruzar a pie entre islas es agradable con tiempo seco. Los puentes están expuestos al viento, así que ten pensada una opción en transporte. No pises el agua helada salvo que las autoridades locales digan que es seguro y vayas con alguien que lo conozca.
+Cruzar a pie entre islas es agradable con tiempo seco. Los puentes están expuestos al viento, así que ten pensada una opción en transporte. No camines sobre el hielo de lagos o del mar salvo que las autoridades locales digan que es seguro y vayas con alguien que lo conozca.
 
 ## Comida y pausas calientes
 

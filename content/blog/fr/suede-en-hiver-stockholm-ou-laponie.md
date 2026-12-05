@@ -85,7 +85,7 @@ La fika, la pause café et pâtisserie, est une façon naturelle de se réchauff
 
 ## Se déplacer à Stockholm
 
-Le métro, les tramways, les bus et quelques ferries composent le réseau public. Plusieurs stations de métro sont ornées de peintures et de roche sculptée, ce qui fait une sorte de promenade à l'abri et à peu de frais un jour de pluie. Renseignez-vous sur les règles actuelles des titres de transport avant de monter.
+Le métro, les tramways, les bus et quelques ferries composent le réseau public. Plusieurs stations de métro sont ornées de peintures et de roche sculptée, ce qui fait une sorte de promenade à l'abri un jour de pluie. Renseignez-vous sur les règles actuelles des titres de transport avant de monter.
 
 Marcher d'île en île est agréable par temps sec. Les ponts sont exposés au vent, gardez donc une option en transport. Ne vous aventurez pas sur l'eau gelée sauf si les autorités locales la déclarent sûre et si vous êtes avec quelqu'un qui la connaît.
 

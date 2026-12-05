@@ -1,6 +1,6 @@
 ---
 title: "Noorwegen in de winter: Oslo of Tromsø"
-description: "Noorwegen in de winter: kies Oslo of Tromsø op basis van je soort reis, plan binnenankers, zie noorderlicht als bonus en houd een slechtweerversie klaar."
+description: "Noorwegen in de winter: kies Oslo of Tromsø op basis van je soort reis, plan vaste binnenuitjes, zie noorderlicht als bonus en houd een slechtweerversie klaar."
 date: 2026-12-05
 updated: 2026-12-05
 lang: nl

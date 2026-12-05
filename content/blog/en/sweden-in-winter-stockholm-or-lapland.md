@@ -85,7 +85,7 @@ A fika, the coffee and pastry break, is a natural way to warm up. Put one in eac
 
 ## Getting around Stockholm
 
-The metro, trams, buses and some ferries make up the public network. Several metro stations are decorated with paintings and sculpted rock, which makes a free indoor walk of sorts on a wet day. Look up current ticket rules before you ride.
+The metro, trams, buses and some ferries make up the public network. Several metro stations are decorated with paintings and sculpted rock, which makes an indoor walk of sorts on a wet day. Look up current ticket rules before you ride.
 
 Walking between islands is pleasant in dry weather. Bridges are exposed to wind, so have a transit option in mind. Do not step onto frozen water unless local authorities say it is safe and you are with someone who knows it.
 

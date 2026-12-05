@@ -1,6 +1,6 @@
 ---
 title: "France en hiver : city break à Paris, Lyon ou Nice"
-description: "France en hiver, quelle ville choisir : Paris pour les musées, Lyon pour la table ou Nice pour marcher au doux, avec comparatif, plan de pluie et liste."
+description: "France en hiver, quelle ville choisir : Paris pour les musées, Lyon pour la table ou Nice pour marcher dans la douceur, avec comparatif, plan de pluie et liste."
 date: 2026-12-05
 updated: 2026-12-05
 lang: fr

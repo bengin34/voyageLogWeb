@@ -1,6 +1,6 @@
 ---
 title: "Noruega no inverno: Oslo ou Tromsø para a sua viagem"
-description: "Noruega no inverno: escolha Oslo ou Tromsø pelo tipo de viagem, planeje âncoras cobertas, trate a aurora boreal como bônus e tenha um plano para mau tempo."
+description: "Noruega no inverno: escolha Oslo ou Tromsø pelo tipo de viagem, planeje programas fechados, trate a aurora boreal como bônus e tenha um plano para mau tempo."
 date: 2026-12-05
 updated: 2026-12-05
 lang: pt

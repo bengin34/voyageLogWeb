@@ -10,7 +10,7 @@ faq:
     a: "Kraków pasuje na wyjazd z dużym Starym Miastem, Wawelem i Kazimierzem. Gdańsk pasuje osobom, które chcą portu nad Bałtykiem, historii morskiej i możliwości spaceru nad morzem w Sopocie. Na wybrzeżu bywa wietrznie."
   - q: "Ile dni potrzeba?"
     a: "Trzy dni to wygodna długość dla każdego z tych miast. Dodaj dzień, jeśli chcesz wycieczki, takiej jak kopalnia soli w Wieliczce z Krakowa albo zamek w Malborku z Gdańska."
-  - q: "Jak zimno jest wtedy w Polsce?"
+  - q: "Jak zimno jest zimą w Polsce?"
     a: "To mocno zależy od dnia i roku: od łagodnej, wilgotnej pogody po silny mróz i śnieg. Spakuj ciepłe warstwy i nieprzemakalne buty z przyczepną podeszwą, a prognozę sprawdź krótko przed wyjazdem."
   - q: "Czy wizytę w Auschwitz-Birkenau trzeba rezerwować wcześniej?"
     a: "Wstęp na teren miejsca pamięci regulują karty wstępu i zasady, które mogą się zmieniać, więc sprawdź oficjalną stronę muzeum dużo przed swoją datą. To miejsce upamiętnienia i wymaga dnia, w którym nie planujesz niczego lekkiego."
@@ -20,7 +20,7 @@ faq:
 
 # Polska zimą: Kraków czy Gdańsk na city break
 
-Jeśli myślisz o city breaku po kraju i Polska zimą ma być celem sama w sobie, wybierz Kraków, gdy chcesz wielkiego średniowiecznego rynku, wzgórza zamkowego i uliczek Kazimierza. Wybierz Gdańsk, gdy chcesz portowego miasta z wysokimi kamienicami i mocnymi muzeami historii najnowszej. Oba mają dość miejsc pod dachem, żeby udźwignąć krótki wyjazd przy każdej pogodzie.
+Jeśli planujesz zimowy city break w kraju, wybierz Kraków, gdy chcesz wielkiego średniowiecznego rynku, wzgórza zamkowego i uliczek Kazimierza. Wybierz Gdańsk, gdy chcesz portowego miasta z wysokimi kamienicami i mocnymi muzeami historii najnowszej. Oba mają dość miejsc pod dachem, żeby udźwignąć krótki wyjazd przy każdej pogodzie.
 
 Kraków leży w głębi lądu na południu, Gdańsk na północnym wybrzeżu. Na kilka dni wybierz jedno.
 

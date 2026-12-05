@@ -94,7 +94,7 @@ Uitstappen passen het best in de eerste helft van je verblijf. Gooien weer of ve
 
 ## Waar verblijven
 
-In Krakau houdt de rand van de oude stad of Kazimierz de wandelingen kort. Kamers direct aan het plein of bij drukke bars kunnen luidruchtig zijn. In Gdansk ligt de Hoofdstad, het historische centrum, centraal, terwijl een kamer aan de overkant van de rivier rustiger kan zijn. Vraag in beide steden naar trappen en verwarming in oudere panden.
+In Krakau houdt de rand van de oude stad of Kazimierz de wandelingen kort. Kamers direct aan het plein of bij drukke bars kunnen luidruchtig zijn. In Gdansk ligt de Główne Miasto, het historische centrum, centraal, terwijl een kamer aan de overkant van de rivier rustiger kan zijn. Vraag in beide steden naar trappen en verwarming in oudere panden.
 
 ## Kleding en daglicht
 

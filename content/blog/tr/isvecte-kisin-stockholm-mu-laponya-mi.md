@@ -85,7 +85,7 @@ Kahve ve hamur işi molası olan fika, ısınmanın doğal yoludur. Her öğlede
 
 ## Stockholm'de ulaşım
 
-Toplu taşıma ağı metro, tramvay, otobüs ve bazı feribotlardan oluşur. Birkaç metro istasyonu resimlerle ve oyulmuş kayayla süslüdür, bu da ıslak bir günde ücretsiz bir tür kapalı yürüyüş demektir. Binmeden önce güncel bilet kurallarına bakın.
+Toplu taşıma ağı metro, tramvay, otobüs ve bazı feribotlardan oluşur. Birkaç metro istasyonu resimlerle ve oyulmuş kayayla süslüdür, bu da ıslak bir günde bir tür kapalı yürüyüş demektir. Binmeden önce güncel bilet kurallarına bakın.
 
 Kuru havada adalar arasında yürümek keyiflidir. Köprüler rüzgâra açıktır, aklınızda bir toplu taşıma seçeneği olsun. Yerel yetkililer güvenli demedikçe ve yanınızda orayı bilen biri olmadıkça donmuş suyun üzerine çıkmayın.
 

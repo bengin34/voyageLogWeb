@@ -85,7 +85,7 @@ Fika, die Pause mit Kaffee und Gebäck, ist eine natürliche Art, sich aufzuwär
 
 ## In Stockholm unterwegs
 
-Metro, Tram, Busse und einige Fähren bilden das öffentliche Netz. Mehrere Metrostationen sind mit Malereien und gestaltetem Fels geschmückt, was an einem nassen Tag eine Art kostenlosen Spaziergang drinnen ergibt. Schau vor der Fahrt nach den aktuellen Ticketregeln.
+Metro, Tram, Busse und einige Fähren bilden das öffentliche Netz. Mehrere Metrostationen sind mit Malereien und gestaltetem Fels geschmückt, was an einem nassen Tag eine Art Spaziergang drinnen ergibt. Schau vor der Fahrt nach den aktuellen Ticketregeln.
 
 Bei trockenem Wetter ist es angenehm, zwischen den Inseln zu Fuß zu gehen. Brücken sind dem Wind ausgesetzt, also behalte eine Fahrt als Alternative im Kopf. Betritt zugefrorene Gewässer nur, wenn die örtlichen Behörden es für sicher erklären und jemand dabei ist, der sich auskennt.
 
