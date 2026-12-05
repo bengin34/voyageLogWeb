@@ -2,7 +2,7 @@
 title: "Where to travel in Europe in winter: pick by trip type"
 description: "Where to travel in Europe in winter: choose by traveller type, from city breaks and mild sun to snow and northern lights, with links to every winter guide."
 date: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-05
 lang: en
 key: winter-europe-hub
 faq:
@@ -53,6 +53,10 @@ If you want a trip that works whatever the sky does, choose a city with strong i
 
 **Denmark.** Copenhagen or Aarhus for a calm, museum-led weekend. See [Denmark in winter](/en/blog/denmark-in-winter-copenhagen-or-aarhus/).
 
+**France.** Paris for museums, Lyon for food or Nice for milder walks. See [France in winter](/en/blog/france-in-winter-paris-lyon-or-nice/).
+
+**Poland.** Kraków or Gdańsk, both with plenty indoors. See [Poland in winter](/en/blog/poland-in-winter-krakow-or-gdansk/).
+
 ## Milder winters in the south
 
 If you want a softer winter, go south, but keep expectations honest. Milder does not mean warm, and cool mornings and wet days still happen.
@@ -61,7 +65,9 @@ If you want a softer winter, go south, but keep expectations honest. Milder does
 
 **Spain.** Seville and Málaga for a city break, and the Canary Islands for beach and trail days. See [Spain in winter](/en/blog/spain-in-winter-where-to-go/).
 
-In both, plan one base, one anchor per day and a rain option. The south forgives weather better than the north, but it does not remove it.
+**Greece.** Athens or Thessaloniki, with bright days and wet ones. See [Greece in winter](/en/blog/greece-in-winter-athens-or-thessaloniki/).
+
+In all three, plan one base, one anchor per day and a rain option. The south forgives weather better than the north, but it does not remove it.
 
 {{cta}}
 
@@ -73,7 +79,11 @@ If you want a winter landscape, accept that the trip is more work and that weath
 
 **Finland.** Helsinki is the easy city option, and Rovaniemi and Lapland are the snowy one. See [Finland in winter](/en/blog/finland-in-winter-helsinki-or-lapland/).
 
-Neither can promise northern lights. Give yourself several nights, keep a warm indoor option for every outdoor plan, and treat any sighting as a bonus. Travel days are the likeliest to slip, so avoid fixed bookings on departure day.
+**Norway.** Oslo for museums, Tromsø for an Arctic setting. See [Norway in winter](/en/blog/norway-in-winter-oslo-or-tromso/).
+
+**Sweden.** Stockholm for the city, Swedish Lapland for the north. See [Sweden in winter](/en/blog/sweden-in-winter-stockholm-or-lapland/).
+
+None of these can promise northern lights. Give yourself several nights, keep a warm indoor option for every outdoor plan, and treat any sighting as a bonus. Travel days are the likeliest to slip, so avoid fixed bookings on departure day.
 
 ## Beyond Europe: two winter ideas
 
@@ -124,7 +134,7 @@ Answer four questions.
 3. How much cold can I enjoy? If the answer is not much, go south.
 4. Is there a December event I want? If yes, it is a Christmas trip, and the dates come first.
 
-Then pick one destination from the list above and read its guide. Do not try to compare all eleven at once.
+Then pick one destination from the list above and read its guide. Do not try to compare every one of them at once.
 
 ## What this page cannot tell you
 
