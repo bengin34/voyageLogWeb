@@ -76,7 +76,7 @@ function svg({ title, lang, minutes }) {
   const blockHeight = lines.length * lineHeight;
   const top = (H - blockHeight) / 2 + size * 0.1 + 20;
   const tspans = lines
-    .map((line, i) => `<tspan x="${x}" y="${(top + i * lineHeight).toFixed(1)}">${esc(line)}</tspan>`)
+    .map((line, i) => `<tspan x="${x}" y="${(top + i * lineHeight).toFixed(1)}">${esc(line)}${rtl ? '\u200F' : ''}</tspan>`)
     .join('');
   const label = `${locales[lang].blog.label} · ${minutes} ${locales[lang].blog.readTime}`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">

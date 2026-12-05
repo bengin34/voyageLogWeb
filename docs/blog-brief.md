@@ -68,6 +68,11 @@ faq:                    # exactly 5 items; answers 18-110 words (ja/ko/zh: 40-26
 | morocco-winter | morocco-in-winter-marrakech-or-agadir | Morocco winter: Marrakech or Agadir |
 | netherlands-winter | netherlands-in-winter-city-breaks | Netherlands winter city breaks |
 | switzerland-winter | switzerland-in-winter-city-or-mountains | Switzerland winter without skiing: city or mountains |
+| norway-winter | norway-in-winter-oslo-or-tromso | Norway winter: Oslo city break vs Tromsø Arctic trip |
+| sweden-winter | sweden-in-winter-stockholm-or-lapland | Sweden winter: Stockholm vs Swedish Lapland |
+| france-winter | france-in-winter-paris-lyon-or-nice | France winter: Paris, Lyon or Nice city break |
+| greece-winter | greece-in-winter-athens-or-thessaloniki | Greece winter: Athens or Thessaloniki |
+| poland-winter | poland-in-winter-krakow-or-gdansk | Poland winter: Kraków or Gdańsk |
 
 ## Country and season guides (added 2026-10-30)
 - These are discovery articles, not app-comparison pages. Answer the destination question first with named places, realistic choices, a suggested pace, a weather alternative and a practical checklist.
