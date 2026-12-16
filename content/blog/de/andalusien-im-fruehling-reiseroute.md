@@ -2,16 +2,16 @@
 title: "Andalusien im Frühling: Reiseroute für Sevilla, Córdoba, Granada"
 description: "Andalusien im Frühling: ein Wochenende in einer Stadt oder eine Woche mit Sevilla, Córdoba und Granada. Mit Fixpunkt-Regel, Rahmenplan und Checkliste."
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-16
 lang: de
 key: spain-spring-andalusia
 faq:
   - q: "Wie lange sollte ich für Andalusien im Frühling einplanen?"
     a: "Für ein langes Wochenende reicht eine Stadt, zum Beispiel Sevilla. Für Sevilla, Córdoba und Granada ist eine Woche ein vernünftiger Rahmen, weil die Wechsel Zeit kosten. Mit weniger als fünf Tagen wirkt die Dreier-Route schnell wie ein Abhaken."
   - q: "Ist Andalusien im Frühling schon heiß?"
-    a: "Das lässt sich nicht verlässlich sagen und variiert von Jahr zu Jahr und von Ort zu Ort. Plane Außenzeiten so, dass du sie verschieben kannst, und halte für den Mittag einen Innenblock bereit. Die Vorhersage für deine Reisetage schaust du kurz vor der Abreise an."
+    a: "Das hängt vom Jahr, vom Ort und von der Woche ab, in der du reist. Plane Außenzeiten so, dass du sie verschieben kannst, und halte für den Mittag einen Innenblock bereit. Die Vorhersage für deine Reisetage schaust du kurz vor der Abreise an."
   - q: "Muss ich die Alhambra im Voraus einplanen?"
-    a: "Der Zugang kann begrenzt oder zeitgebunden sein. Prüfe daher früh beim Betreiber, wie Besuche für deine Reisedaten geregelt sind, bevor du Anreise und Unterkunft festlegst. Hier nennen wir keine Regeln und keine Preise, weil sie sich ändern."
+    a: "Ja. Die Nasridenpaläste der Alhambra haben eine feste Einlasszeit und begrenzte Plätze. Buche beim offiziellen Betreiber, bevor du Anreise und Unterkunft festlegst, und sei pünktlich am Eingang der Paläste, sonst verfällt der Besuch."
   - q: "Brauche ich in Andalusien ein Auto?"
     a: "Nicht zwingend. Die Städte lassen sich einzeln zu Fuß erkunden, und für die Wechsel gibt es verschiedene Möglichkeiten. Welche für dich passt, hängt von Gepäck, Zeit und Vorlieben ab. Prüfe Verbindungen und Bedingungen selbst und rechne jeden Wechsel als halben Tag."
   - q: "Gibt es diese Andalusien-Route fertig in VoyageLog?"
@@ -20,11 +20,11 @@ faq:
 
 # Andalusien im Frühling: Reiseroute für Sevilla, Córdoba und Granada
 
-Andalusien im Frühling lässt sich auf zwei Arten bereisen: als langes Wochenende in einer einzigen Stadt oder als Woche mit Sevilla, Córdoba und Granada. Die Dreier-Route ist ein Vorschlag, kein Muss. Wenn du nur drei oder vier Tage hast, ist eine Stadt die bessere Entscheidung. Dieser Text hilft dir, zuerst die Hauptbesuche zu fixieren und die Zeit drumherum offen zu lassen.
+Andalusien im Frühling lässt sich auf zwei Arten bereisen: als langes Wochenende in einer einzigen Stadt oder als Woche mit Sevilla, Córdoba und Granada. Die Dreier-Route ist ein Vorschlag, kein Muss. Wenn du nur drei oder vier Tage hast, ist eine Stadt die bessere Entscheidung. Leg zuerst die Hauptbesuche fest und lass die Zeit drumherum offen.
 
-Was wir nicht versprechen: eine bestimmte Wärme, Blütenpracht, Feste oder Patioöffnungen. Alles davon hängt vom Jahr ab, und für Termine prüfst du aktuelle Angaben der Veranstalter und Betreiber.
+Wärme, Blüte, Feste und geöffnete Patios hängen vom Jahr ab. Termine findest du bei den Veranstaltern und Betreibern.
 
-Wir machen VoyageLog, ein privates Reisetagebuch. Die Tage hier sind redaktionelle Vorschläge für einen Rahmen, keine getestete Tour. Du kannst sie ohne die App nutzen.
+VoyageLog, ein privates Reisetagebuch, machen wir selbst. Die Tagesabläufe sind am Schreibtisch entstanden, wir sind sie nicht selbst abgelaufen. Du kannst sie ohne die App nutzen.
 
 ## Wochenende oder Woche: die Fixpunkt-Regel
 
@@ -56,7 +56,7 @@ Ein praktischer Gedanke noch: Gerade in einer kleineren Stadt wirkt ein Fixpunkt
 
 ## Granada: die Alhambra früh sichern, Albaicín als zweite Hälfte
 
-In Granada ist der Plan am empfindlichsten, weil der Fixpunkt nicht jederzeit zugänglich sein muss. Die Alhambra kann zeitgebunden oder begrenzt zu besuchen sein. Deshalb klärst du sie zuerst, noch bevor du Unterkunft und Rückreise festlegst. Sie bestimmt den Tag, nicht umgekehrt.
+In Granada ist der Plan am empfindlichsten. Für die Nasridenpaläste der Alhambra gilt die Uhrzeit auf dem Ticket, und die Plätze sind begrenzt. Deshalb buchst du sie zuerst, noch bevor du Unterkunft und Rückreise festlegst. Sie bestimmt den Tag, nicht umgekehrt.
 
 Der Albaicín bildet die zweite Hälfte. Das Viertel mit seinen Gassen und Aussichtspunkten ist ein Gebiet für späte Nachmittage, wenn das Licht weicher ist und du keinen festen Termin mehr hast. Plane steile Wege ein und lass Zeit für Pausen.
 
@@ -64,7 +64,7 @@ Der Albaicín bildet die zweite Hälfte. Das Viertel mit seinen Gassen und Aussi
 
 ## Ein siebentägiger Rahmenvorschlag
 
-Dieser Rahmen ist ein Vorschlag, kein getesteter Plan. Er zeigt, wie sich die Fixpunkt-Regel auf eine Woche legt.
+Der Rahmen zeigt, wie sich die Fixpunkt-Regel auf eine Woche legt.
 
 **Tag 1 bis 3, Sevilla:** Ankunft und freier Nachmittag. Am zweiten Tag der Real Alcázar als Fixpunkt, der Rest bleibt offen. Der dritte Tag gehört dem Viertel, das dir am besten gefallen hat.
 
@@ -98,7 +98,7 @@ Wenn dir drei Städte zu viel sind, nimm zwei: Sevilla und Granada, oder Sevilla
 
 Wer schon einmal in Andalusien war, kann die Fixpunkte tauschen: Statt des bekannten Hauptbesuchs wählst du ein Viertel, das du bisher nur gestreift hast. Dann wird aus dem Fixpunkt ein Tag mit Ziel, aber ohne Eintrittstermin, und der Plan wird deutlich leichter.
 
-Die Feste und die Karwoche verändern Verfügbarkeit und Atmosphäre. Wir nennen keine Daten und prüfen nichts für dich. Wer in der Karwoche reist, braucht einen eigenen Plan, der hier nicht steckt. Auch Hitze, Regen und Blüte sind weder planbar noch zugesagt.
+Die Feste und die Karwoche verändern Verfügbarkeit und Atmosphäre. Wer in der Karwoche reist, braucht einen eigenen Plan, den diese Route nicht ersetzt. Hitze, Regen und Blüte lassen sich nicht vorab planen.
 
 ## Checkliste vor der Abreise
 

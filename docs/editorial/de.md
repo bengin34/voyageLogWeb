@@ -282,3 +282,65 @@ Edited with the `blog-editor-de` skill (procedure from `blog-editor-core/REFEREN
 - The title carries „2026“, which is correct for this season, but the dates must be refreshed each autumn.
 
 **Checks:** check-blog all clear, guard clean, 1740 words, updated 2026-10-24, title unchanged
+
+## andalusien-im-fruehling-reiseroute, 2026-12-16
+
+**Verdict:** Publish after edits
+**Primary query:** Andalusien im Frühling
+**Summary:** Clear one-fixed-point-per-city rule. Hedging ("wir nennen keine Regeln"), one garbled Alhambra sentence and a vague Alhambra FAQ answer.
+
+**What changed**
+- Alhambra FAQ and Granada section: vague "kann begrenzt sein" → timed entry and limited places for the Nasrid palaces.
+- Announcing sentence and "we do not check for you" framing cut; disclosure "VoyageLog … machen wir selbst"; "getestet" wording replaced.
+
+**Facts verified**
+- Nasrid palaces: fixed entry time, limited capacity, no visit if late (https://www.alhambra-patronato.es/en/visit/faq)
+
+**Removed or generalized**
+- none
+
+**Still uncertain, for the owner**
+- Alcázar, Mezquita-Catedral and district descriptions not rechecked today; they carry no hours or prices.
+
+**Checks:** check-blog all clear, guard clean, 1347 words, updated 2026-12-16, title unchanged
+
+## deutschland-im-winter-staedtereisen, 2026-12-16
+
+**Verdict:** Publish after edits
+**Primary query:** Deutschland im Winter
+**Summary:** Honest about snow and markets. Padded, and vague where museum closing days are checkable.
+
+**What changed**
+- Added Monday closing for both museums; FAQ answers open with the direct answer; padded sentences shortened; disclosure; "getestet" wording replaced.
+
+**Facts verified**
+- Haus der Bayerischen Geschichte: closed Mondays, open on Monday holidays; fixed closing days 24, 25, 31 Dec, 1 Jan, Good Friday (https://www.hdbg.de/en/your-visit/opening-hours-and-directions.html)
+- Kunsthalle Bremen: closed Mondays (https://kunsthalle-bremen.de/en/plan-your-visit/your-visit)
+
+**Removed or generalized**
+- none
+
+**Still uncertain, for the owner**
+- Body still repeats "prüfe die Öffnungstage" across sections; a rewrite could cut further.
+
+**Checks:** check-blog all clear, guard clean, 1465 words, updated 2026-12-16, title unchanged
+
+## frankreich-im-sommer-stadt-oder-see, 2026-12-16
+
+**Verdict:** Publish after edits
+**Primary query:** Frankreich im Sommer: Stadt oder See
+**Summary:** Good "Wunschtag" test. Repeated disclaimers ("wir sagen nichts", "wir nennen keine") read as filler.
+
+**What changed**
+- Disclaimers turned into plain advice; disclosure; "getestet" wording replaced; "Leserinnen und Leser" → "Wer … wohnt".
+
+**Facts verified**
+- none added; VoyageLog statements match `src/locales/en.js`
+
+**Removed or generalized**
+- none
+
+**Still uncertain, for the owner**
+- City descriptions (Vieux Lyon, Fourvière, Petite France, Annecy canals) not rechecked today; no hours or prices stated.
+
+**Checks:** check-blog all clear, guard clean, 1415 words, updated 2026-12-16, title unchanged
