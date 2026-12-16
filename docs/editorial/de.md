@@ -314,7 +314,7 @@ Edited with the `blog-editor-de` skill (procedure from `blog-editor-core/REFEREN
 - Added Monday closing for both museums; FAQ answers open with the direct answer; padded sentences shortened; disclosure; "getestet" wording replaced.
 
 **Facts verified**
-- Haus der Bayerischen Geschichte: closed Mondays, open on Monday holidays (https://www.hdbg.de/en/your-visit/opening-hours-and-directions.html)
+- Haus der Bayerischen Geschichte: closed Mondays, open on Monday holidays; fixed closing days 24, 25, 31 Dec, 1 Jan, Good Friday (https://www.hdbg.de/en/your-visit/opening-hours-and-directions.html)
 - Kunsthalle Bremen: closed Mondays (https://kunsthalle-bremen.de/en/plan-your-visit/your-visit)
 
 **Removed or generalized**

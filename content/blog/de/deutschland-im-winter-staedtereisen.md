@@ -50,7 +50,7 @@ Bei Regen oder unpassenden Außenbedingungen lässt sich der Spaziergang kürzen
 
 In Regensburg kannst du die Altstadt, die Steinerne Brücke und das Donauufer als Ausgangspunkte eines kompakten Besuchs betrachten. Entscheide, welchen Bereich du in Ruhe sehen möchtest. Die Brücke ist ein konkreter Ort, an dem du kurz verweilen kannst, kein Auftrag, anschließend sämtliche Wege am Wasser abzulaufen.
 
-Als Innenoption kommt etwa das Haus der Bayerischen Geschichte infrage. Es ist montags geschlossen, außer wenn auf den Montag ein Feiertag fällt. Welche Ausstellung gerade läuft, siehst du auf der Seite des Hauses.
+Als Innenoption kommt etwa das Haus der Bayerischen Geschichte infrage. Es ist montags geschlossen, außer wenn auf den Montag ein Feiertag fällt. Am 24., 25. und 31. Dezember, am 1. Januar und am Karfreitag bleibt es geschlossen. Welche Ausstellung gerade läuft, siehst du auf der Seite des Hauses.
 
 Ein möglicher Ablauf beginnt mit der Altstadt, lässt Zeit für ein Essen und legt den Innenbesuch auf einen dazu passenden Abschnitt. Wenn du zwei Tage bleibst, verteile die Interessen. Der zweite Vormittag darf wieder der Altstadt gehören, ohne dass du dafür eine weitere Stadt in den Plan aufnehmen musst.
 
