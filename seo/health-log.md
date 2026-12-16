@@ -28,3 +28,6 @@
 - GSC: `sites` list empty for agent-ops-ga SA: property not shared. Page-2 / low-CTR work skipped (MEN-190).
 - Fixed this run: nothing (no FATAL/REVENUE defect).
 - Left (top): 1) grant GSC access to agent-ops-ga@qrodesk.iam.gserviceaccount.com; 2) E1 title shortening once GSC exists; 3) thin support/impressum (low value).
+
+## 2026-12-16 (MEN-1796)
+- GSC: access OK — sc-domain:getvoyagelog.app, siteRestrictedUser for agent-ops-ga SA (verified 2026-12-16 from main Mac, MEN-1729 plan).
