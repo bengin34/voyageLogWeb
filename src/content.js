@@ -1,5 +1,11 @@
 export const DOMAIN = 'https://getvoyagelog.app';
 export const SUPPORT_EMAIL = 'support@getvoyagelog.app';
+// Brand names, not translated.
+export const SOCIAL_LINKS = [
+  ['Instagram', 'https://www.instagram.com/voyagelogapp/'],
+  ['YouTube', 'https://www.youtube.com/@voyagelogapp'],
+  ['TikTok', 'https://www.tiktok.com/@voyagelog_trip_log'],
+];
 export const APP_STORE_URL = 'https://apps.apple.com/app/id6758159402';
 export const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.voyagelog.app';
 // Play only attributes campaigns passed inside `referrer`; bare utm_* params are ignored.

@@ -7,6 +7,7 @@ import {
   APP_STORE_URL,
   DOMAIN,
   LANG_STORAGE_KEY,
+  SOCIAL_LINKS,
   SUPPORT_EMAIL,
   absoluteUrl,
   blogIndexPath,
@@ -220,6 +221,7 @@ function renderFooter(lang) {
     ...(lang === 'de' ? [['/impressum/', content.footer.impressum]] : []),
   ]
     .map(([href, label]) => `<a href="${href}">${escapeHtml(label)}</a>`)
+    .concat(SOCIAL_LINKS.map(([name, href]) => `<a href="${href}" rel="noopener noreferrer" target="_blank">${name}</a>`))
     .join('');
   return `<footer class="foot">
       <span>${escapeHtml(content.footer.tagline)}</span>
