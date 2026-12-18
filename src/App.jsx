@@ -2,6 +2,7 @@ import { Globe } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   APP_STORE_URL,
+  SOCIAL_LINKS,
   SUPPORT_EMAIL,
   absoluteUrl,
   appLanguages,
@@ -523,6 +524,9 @@ export default function App() {
           <a href="/support/">{content.footer.support}</a>
           {showGermanLegal ? <a href="/impressum/">{content.footer.impressum}</a> : null}
           <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">{content.footer.eula}</a>
+          {SOCIAL_LINKS.map(([name, href]) => (
+            <a key={name} href={href} rel="noopener noreferrer" target="_blank">{name}</a>
+          ))}
         </nav>
         <span className="foot-end">
           <a href={`mailto:${SUPPORT_EMAIL}`}>{content.footer.contact}</a>
