@@ -1,8 +1,8 @@
 ---
-title: "Deutschland im Winter: drei Städtereisen auch ohne Schnee"
-description: "Deutschland im Winter ohne Skiurlaub: Nürnberg, Regensburg oder Bremen für ein Wochenende wählen. Mit kurzen Wegen, Schlechtwetterplan und Checkliste."
+title: "Städtetrip im Januar: Deutschland im Winter ohne Schnee"
+description: "Städtetrip in Deutschland im Januar oder Februar: Nürnberg, Regensburg oder Bremen, auch ohne Schnee. Mit kurzen Wegen, Schlechtwetterplan und Checkliste."
 date: 2026-10-30
-updated: 2026-12-16
+updated: 2026-12-19
 lang: de
 key: germany-winter
 faq:
@@ -18,9 +18,9 @@ faq:
     a: "Nein. Die Vorschläge sind redaktionelle Reiseideen, keine Tourpakete in der App. VoyageLog ist ein manuelles Tagebuch für selbst angelegte Orte und Momente. Es erstellt keine automatische Route und ersetzt weder Navigation noch Buchungsunterlagen."
 ---
 
-# Deutschland im Winter: Städtereisen, die keinen Schnee brauchen
+# Städtetrip in Deutschland im Winter: Ziele für Januar ohne Schnee
 
-Deutschland im Winter lässt sich auch ohne Skiurlaub und Schneegarantie bereisen. Für ein Wochenende kannst du Nürnberg, Regensburg oder Bremen als einzelne Basis wählen und einen kurzen Stadtspaziergang mit einem Museum und längeren Pausen verbinden. Entscheide dich zuerst für die passende Anreise und dein Interesse, nicht für möglichst viele Stationen auf einer Karte.
+Für einen Städtetrip im Januar in Deutschland eignen sich zum Beispiel Nürnberg, Regensburg oder Bremen, auch ohne Skiurlaub und Schneegarantie. Wähle für ein Wochenende eine dieser Städte als Basis und verbinde einen kurzen Stadtspaziergang mit einem Museum und längeren Pausen. Entscheide dich zuerst für die passende Anreise und dein Interesse, nicht für möglichst viele Stationen auf einer Karte.
 
 Der Unterschied zur Adventsliste ist wichtig: Ein Dezemberwochenende mit Marktbesuch ist eine andere Reise als ein ruhiger Januartag. Diese Vorschläge sollen auch dann brauchbar bleiben, wenn der Weihnachtsmarkt beendet ist oder das Wetter nicht zum langen Draußensein passt. Schnee gehört nicht zu den Voraussetzungen.
 
@@ -84,7 +84,7 @@ Eine Weihnachtsmarktreise hängt an konkreten Veranstaltungstagen. Eine allgemei
 
 Für gezielte Marktbesuche prüfst du beim Veranstalter die aktuelle Saison, die Besuchstage und die jeweiligen Zeiten. Schau zusätzlich nach, wie die Anreise vom Markt zur Unterkunft funktioniert. Ein schöner Abend kann viel weniger entspannt enden, wenn du den Rückweg nur angenommen hast.
 
-Für eine Reise nach der Adventszeit streichst du den Marktpunkt bewusst, statt ihn als geschlossenen Rest im Plan zu behalten. Ersetze ihn nur durch etwas, das dich interessiert. Mehr Ideen für eine eigenständige Marktreise stehen in der [Checkliste zu Weihnachtsmärkten in Europa](/de/blog/weihnachtsmaerkte-europa-checkliste/).
+Für eine Reise nach der Adventszeit streichst du den Marktpunkt bewusst, statt ihn als geschlossenen Rest im Plan zu behalten. Ersetze ihn nur durch etwas, das dich interessiert. Mehr Ideen für eine eigenständige Marktreise stehen in der [Checkliste zu Weihnachtsmärkten in Europa](/de/blog/weihnachtsmaerkte-europa-checkliste/). Soll es über die Grenze gehen, hilft der Vergleich für die [Schweiz im Winter ohne Ski](/de/blog/schweiz-im-winter-ohne-ski/).
 
 Weder Schnee noch ein bestimmtes Preisniveau sind hier zugesagt. Vergleiche deine tatsächlichen Reisetage und Angebote, statt „außerhalb des Advents“ automatisch mit günstig oder leer gleichzusetzen. Auch eine kleine Städtereise verdient konkrete Planung statt saisonaler Annahmen.
 

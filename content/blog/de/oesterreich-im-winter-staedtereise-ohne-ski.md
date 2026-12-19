@@ -2,7 +2,7 @@
 title: "Österreich im Winter ohne Ski: Wien, Salzburg oder Innsbruck"
 description: "Österreich im Winter ohne Ski: So wählst du zwischen Wien, Salzburg und Innsbruck, mit Stadtplan statt Schneeversprechen, Alternativen und Checkliste."
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-19
 lang: de
 key: austria-winter-city-breaks
 faq:
@@ -90,7 +90,7 @@ Nicht jede Idee passt für jede Person. Hier drei Auswege.
 
 Wenn dir Wien zu groß ist, nimm Salzburg und halte den Zeitrahmen klein: ein Altstadtabschnitt am Vormittag, ein Innenbesuch am Nachmittag, Schluss. Wenn Salzburg dir zu eng erscheint, nimm Wien und lege nur einen Museumstag fest. Wenn Innsbruck wegen Nebel enttäuscht, wechsle auf den Innenplan und lass den Berg für eine andere Reise. Und wenn du zwei Städte willst, plane drei Nächte oder mehr und sprich vorher ehrlich mit dir ab, ob dir der Wechsel am Zwischentag Spaß macht oder nur Zeit nimmt.
 
-Wer lieber in Deutschland bleibt, findet im [Ratgeber zu Städtereisen in Deutschland im Winter](/de/blog/deutschland-im-winter-staedtereisen/) ähnliche Gedanken für Nürnberg, Regensburg und Bremen. Wer im Advent reist, bekommt dort wieder andere Fragen, die in der [Checkliste zu Weihnachtsmärkten](/de/blog/weihnachtsmaerkte-europa-checkliste/) stehen.
+Wer lieber in Deutschland bleibt, findet im [Ratgeber zu Städtereisen in Deutschland im Winter](/de/blog/deutschland-im-winter-staedtereisen/) ähnliche Gedanken für Nürnberg, Regensburg und Bremen. Wer im Advent reist, bekommt dort wieder andere Fragen, die in der [Checkliste zu Weihnachtsmärkten](/de/blog/weihnachtsmaerkte-europa-checkliste/) stehen. Für das Nachbarland gibt es den Vergleich Seestadt oder Bergdorf: [Schweiz im Winter ohne Ski](/de/blog/schweiz-im-winter-ohne-ski/).
 
 ## Grenzen dieses Ratgebers
 

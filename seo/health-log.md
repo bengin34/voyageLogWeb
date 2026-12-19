@@ -41,3 +41,13 @@
 - GSC: not queried. Property access granted (2026-12-16), but this run's Mac (worker) has no gcloud account. Page-2 / low-CTR work skipped.
 - Fixed this run: nothing (no FATAL/REVENUE defect).
 - Left (top): 1) GSC data for worker-Mac runs (agent-ops issue); 2) E1 title shortening once GSC data exists; 3) thin support/impressum (low value).
+
+## 2026-12-19 (MEN-4423)
+- Crawl `bin/seo-crawl https://getvoyagelog.app`: 509 URLs (+26, MEN-4410 guides). FATAL 0 · REVENUE 2 (THIN 2) · FLUFF 123 (TITLE 121, DESCRIPTION 2).
+- New vs last run: TITLE +2 follows new URLs; nothing else.
+- GSC: 1312 rows (file 2026-12-19T13:04:44Z, window 2026-11-19..2026-12-16). 846 rows without `#fragment` sitelink URLs; derivations use those (fragment rows are 0-click duplicates).
+- Page-2 (pos 8-20, ≥20 impr): 8 rows on 3 pages: `ja/best-travel-journal-apps` (6), `de/deutschland-im-winter-staedtereisen` (`städtetrip im januar deutschland`, 40 impr, pos 8.3), `de/schweiz-im-winter-ohne-ski` (31 impr, pos 8.4).
+- Low CTR (pos ≤8, CTR < half of 4.5% median over ≥20-impr rows): 1: `遠征記録地図アプリ` → ja journal apps (57 impr, 0 clicks).
+- Fixed: DE Germany winter title/description/H1/intro target `städtetrip januar`; 2 internal links to DE Switzerland guide; JA journal apps intro + description answer 行った場所/遠征 queries (title kept: page has 100 clicks).
+- REVENUE THIN `/support/`, `/impressum/`: legal/contact pages, left as is. FLUFF DESCRIPTION 2 (`zh/blog`, `impressum`): fine.
+- Left (top): 1) E1 title shortening, GSC data now exists; 2) `en/best-travel-journal-apps` pos 62.6 (111 impr); 3) `en/polarsteps-alternatives` pos 23.2 (83 impr); 4) `en/countries-visited-tracker` pos 57.6 (62 impr); 5) thin support/impressum.
