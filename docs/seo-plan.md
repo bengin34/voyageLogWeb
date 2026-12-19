@@ -242,6 +242,8 @@ Aşağıdaki tarihler çalışma takvimidir; indekslenme süresi, arama hacmi ve
 | Haziran–Ağustos 2027 | Mart–Nisan 2027 | İtalya yaz rehberini TR/DE için yerelleştirme; Yunanistan yazında tek üs seçimi | Ulaşım ve yerel erişim kontrolü; yinelenen genel listelerden kaçınma |
 | Eylül–Kasım 2027 | Haziran–Temmuz 2027 | Türkiye sonbaharını EN/DE için yerelleştirme; Japonya sonbaharında şehir ve doğa seçimi | Mevcut rehberdeki açığın gerçek sorgularla desteklenmesi |
 
+19 Aralık 2026 (MEN-4410): Japonya ilkbaharı ve İrlanda ilkbaharı 14 dilin tamamında.
+
 ### Ölçüm ve genişletme kararı
 
 Her rehber için yayın tarihi, hedef dil/ülke, GSC gösterimleri, sorgular ve tıklamalar; Plausible'da girişler ve mağaza çıkış tıklamaları ayrı izlenir. Gösterim ile kurulum aynı şey değildir. Mağaza çıkış tıklaması kurulum olarak raporlanmaz.
