@@ -31,3 +31,13 @@
 
 ## 2026-12-16 (MEN-1796)
 - GSC: access OK — sc-domain:getvoyagelog.app, siteRestrictedUser for agent-ops-ga SA (verified 2026-12-16 from main Mac, MEN-1729 plan).
+
+## 2026-12-19 (MEN-4413)
+- Crawl `bin/seo-crawl https://getvoyagelog.app`: 483 URLs (no change). FATAL 0 · REVENUE 2 (THIN 2) · FLUFF 121 (TITLE 119, DESCRIPTION 2).
+- New vs last week: none.
+- REVENUE THIN: `/support/` (61 words), `/impressum/` (49 words): legal/contact pages, left as is.
+- FLUFF DESCRIPTION 2: `zh/blog` (35, CJK), `impressum` (45): fine.
+- FLUFF TITLE 119: over 70 chars incl. ` | VoyageLog`. Experiment E1; needs GSC CTR data first, not changed.
+- GSC: not queried. Property access granted (2026-12-16), but this run's Mac (worker) has no gcloud account. Page-2 / low-CTR work skipped.
+- Fixed this run: nothing (no FATAL/REVENUE defect).
+- Left (top): 1) GSC data for worker-Mac runs (agent-ops issue); 2) E1 title shortening once GSC data exists; 3) thin support/impressum (low value).
