@@ -20,7 +20,7 @@ faq:
 
 # Städtetrip in Deutschland im Winter: Ziele für Januar ohne Schnee
 
-Für einen Städtetrip im Januar in Deutschland eignen sich zum Beispiel Nürnberg, Regensburg oder Bremen, auch ohne Skiurlaub und Schneegarantie. Wähle für ein Wochenende eine dieser Städte als Basis und einen kurzen Stadtspaziergang mit einem Museum und längeren Pausen verbinden. Entscheide dich zuerst für die passende Anreise und dein Interesse, nicht für möglichst viele Stationen auf einer Karte.
+Für einen Städtetrip im Januar in Deutschland eignen sich zum Beispiel Nürnberg, Regensburg oder Bremen, auch ohne Skiurlaub und Schneegarantie. Wähle für ein Wochenende eine dieser Städte als Basis und verbinde einen kurzen Stadtspaziergang mit einem Museum und längeren Pausen. Entscheide dich zuerst für die passende Anreise und dein Interesse, nicht für möglichst viele Stationen auf einer Karte.
 
 Der Unterschied zur Adventsliste ist wichtig: Ein Dezemberwochenende mit Marktbesuch ist eine andere Reise als ein ruhiger Januartag. Diese Vorschläge sollen auch dann brauchbar bleiben, wenn der Weihnachtsmarkt beendet ist oder das Wetter nicht zum langen Draußensein passt. Schnee gehört nicht zu den Voraussetzungen.
 
