@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import matter from './matter.mjs';
 import { Marked } from 'marked';
 import {
-  APP_STORE_URL,
+  APP_STORE_LINK,
   DOMAIN,
   LANG_STORAGE_KEY,
   SOCIAL_LINKS,
@@ -232,13 +232,11 @@ function renderFooter(lang) {
 
 function renderCta(lang, slug) {
   const content = locales[lang];
-  const utm = `utm_source=blog&utm_medium=web&utm_campaign=${encodeURIComponent(slug)}`;
-  const appStoreUrl = `${APP_STORE_URL}?${utm}`;
   return `<aside class="cta">
   <p class="cta-title">${escapeHtml(content.blog.ctaTitle)}</p>
   <p>${escapeHtml(content.blog.ctaBody)}</p>
   <div class="actions">
-    <a class="btn" href="${escapeHtml(appStoreUrl)}" rel="noopener">${escapeHtml(content.hero.appStore)}</a>
+    <a class="btn" href="${escapeHtml(APP_STORE_LINK)}" rel="noopener">${escapeHtml(content.hero.appStore)}</a>
     <a class="text-link" href="${escapeHtml(playStoreUrl('blog', slug))}" rel="noopener">${escapeHtml(content.hero.googlePlay)}</a>
   </div>
 </aside>`;
@@ -422,6 +420,7 @@ function renderPost(post, posts, stylesheet) {
     </main>
     ${renderFooter(post.lang)}
     </div>
+    <script src="/go/store-clicks.js" defer></script>
   </body>
 </html>
 `;
@@ -478,6 +477,7 @@ function renderIndex(lang, posts, stylesheet) {
     </main>
     ${renderFooter(lang)}
     </div>
+    <script src="/go/store-clicks.js" defer></script>
   </body>
 </html>
 `;

@@ -1,7 +1,7 @@
 import { Globe } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  APP_STORE_URL,
+  APP_STORE_LINK,
   SOCIAL_LINKS,
   SUPPORT_EMAIL,
   absoluteUrl,
@@ -163,7 +163,7 @@ function StagePhoto({ alt }) {
 function StoreLinks({ content, lang, size = 'lg' }) {
   return (
     <div className={`actions actions-${size}`}>
-      <a className="btn" href={APP_STORE_URL} target="_blank" rel="noreferrer">
+      <a className="btn" href={APP_STORE_LINK} target="_blank" rel="noreferrer">
         {content.hero.appStore}
       </a>
       <a className="text-link" href={playStoreUrl('site', `home-${lang}`)} target="_blank" rel="noreferrer">
@@ -391,7 +391,7 @@ export default function App() {
           <div className="stage-bar">
             <span>{content.footer.tagline}</span>
             <span className="stage-links">
-              <a href={APP_STORE_URL} target="_blank" rel="noreferrer">
+              <a href={APP_STORE_LINK} target="_blank" rel="noreferrer">
                 App Store
               </a>
               <a href={playStoreUrl('site', `home-${currentLang}`)} target="_blank" rel="noreferrer">
