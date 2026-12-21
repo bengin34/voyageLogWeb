@@ -8,7 +8,7 @@ export const SOCIAL_LINKS = [
 ];
 export const APP_STORE_URL = 'https://apps.apple.com/app/id6758159402';
 // Links people tap: Apple attributes only `ct` (agent-ops bin/mklink voyagelog web site), never utm_*.
-export const APP_STORE_LINK = `${APP_STORE_URL}?ct=web-site&mt=8`;
+export const APP_STORE_LINK = `${APP_STORE_URL}?pt=128310148&ct=web-site&mt=8`;
 export const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.voyagelog.app';
 // Play only attributes campaigns passed inside `referrer`; bare utm_* params are ignored.
 export const playStoreUrl = (source, campaign) =>
