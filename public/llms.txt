@@ -1,0 +1,31 @@
+# VoyageLog
+
+> VoyageLog is a private, offline-first travel journal app for iPhone and Android. You record trips, places and moments; the data stays on your device and no account is needed.
+
+- For: travellers who want a personal record of trips, not a social feed
+- Not a trip planner, and it does not track your route automatically
+- Export: share a trip as PDF or image for free; JSON, Excel and ZIP export are in Pro
+- Free: a limited number of trips. Pro: unlimited trips, advanced search and the data exports
+- Languages of this site: 14, including English, German, Japanese, Spanish and Turkish
+
+## Get the app
+
+- [App Store](https://apps.apple.com/app/id6758159402)
+- [Google Play](https://play.google.com/store/apps/details?id=com.voyagelog.app)
+
+## Guides
+
+- [How to keep a travel journal](https://getvoyagelog.app/en/blog/how-to-keep-a-travel-journal/)
+- [Travel journal apps compared](https://getvoyagelog.app/en/blog/best-travel-journal-apps/) (written by the maker of VoyageLog)
+- [Offline travel journal app](https://getvoyagelog.app/en/blog/offline-travel-journal-app/)
+- [Polarsteps alternatives](https://getvoyagelog.app/en/blog/polarsteps-alternatives/) (written by the maker of VoyageLog)
+- [Google Maps Timeline alternative](https://getvoyagelog.app/en/blog/google-maps-timeline-alternative/)
+- [Countries visited tracker](https://getvoyagelog.app/en/blog/countries-visited-tracker/)
+- [Print a travel journal as PDF](https://getvoyagelog.app/en/blog/print-travel-journal-pdf/)
+- [All articles](https://getvoyagelog.app/en/blog/)
+
+## About
+
+- [Support](https://getvoyagelog.app/support/)
+- [Privacy](https://getvoyagelog.app/privacy/)
+- [Terms](https://getvoyagelog.app/terms/)
