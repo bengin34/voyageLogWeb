@@ -308,7 +308,9 @@ function structuredData(post, posts) {
 
 function renderHead({ lang, title, description, canonical, alternates, image, stylesheet, jsonLd, type, published, modified }) {
   const content = locales[lang];
-  const fullTitle = title.includes('VoyageLog') ? title : `${title} | VoyageLog`;
+  const branded = `${title} | VoyageLog`;
+  // Bing flags titles over 70 characters: long ones drop the brand suffix.
+  const fullTitle = title.includes('VoyageLog') || branded.length > 70 ? title : branded;
   const articleMeta =
     type === 'article'
       ? `<meta property="article:published_time" content="${published}" />
