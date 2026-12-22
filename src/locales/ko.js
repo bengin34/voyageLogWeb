@@ -157,7 +157,7 @@ export default {
     label: '블로그',
     title: 'VoyageLog 블로그',
     metaTitle: 'VoyageLog 블로그 - 여행 일기, 앱, 도시 목록',
-    description: '여행 일기를 쓰는 방법, 나에게 맞는 앱 고르기, 꼭 가 볼 만한 장소에 대한 실용적인 글을 모았어요.',
+    description: '여행 일기를 꾸준히 쓰는 방법, 나에게 맞는 여행 기록 앱 고르기, 여행을 PDF로 남기는 법, 계절별 여행지와 도시 고르기까지 여행 계획과 기록에 도움이 되는 실용적인 글을 모았어요.',
     updated: '업데이트',
     readTime: '분 읽기',
     contents: '목차',

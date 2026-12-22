@@ -157,7 +157,7 @@ export default {
     label: '博客',
     title: 'VoyageLog 博客',
     metaTitle: 'VoyageLog 博客 - 旅行日记、App 推荐与城市清单',
-    description: '关于写旅行日记、挑选合适的 App，以及哪些地方值得去打卡的实用文章。',
+    description: '关于写旅行日记的实用文章：怎样坚持记录、怎样挑选合适的旅行日记 App、怎样把旅行导出成 PDF，以及不同季节去欧洲、日本等地时，该选哪座城市、怎样安排行程。',
     updated: '更新于',
     readTime: '分钟读完',
     contents: '目录',
