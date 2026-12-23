@@ -11,10 +11,19 @@ export default {
     'VoyageLog ist ein privates Reisetagebuch, das ohne Internet funktioniert. Reisen, Orte, Momente, Fotos und Notizen in einer durchsuchbaren Timeline. Kein Konto nötig.',
   nav: { home: 'VoyageLog Startseite', language: 'Sprache', features: 'Funktionen', search: 'Suche', privacy: 'Datenschutz', faq: 'Fragen' },
   hero: {
-    title: 'Jede Reise, eine ruhige Timeline.',
+    title: 'Deine Welt, Reise für Reise.',
     lead: 'VoyageLog ist ein privates Reisetagebuch für dein Handy. Speichere Orte, Momente, Fotos und Notizen zu jeder Reise und finde sie in Sekunden wieder. Kein Konto. Kein Feed. Funktioniert offline.',
     appStore: 'Im App Store laden',
     googlePlay: 'Bei Google Play laden',
+  },
+  // visited, wish and add are the app's own strings (insights.*)
+  map: {
+    hint: 'Tippe auf die Länder, in denen du schon warst.',
+    note: 'In der App füllen deine Reisen diese Karte von selbst.',
+    visited: 'Besucht',
+    wish: 'Möchte ich besuchen',
+    add: 'Land hinzufügen',
+    regions: ['Europa', 'Welt', 'Asien', 'Afrika', 'Amerika', 'Ozeanien'],
   },
   chapters: [
     {

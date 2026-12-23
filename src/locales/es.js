@@ -11,10 +11,19 @@ export default {
     'VoyageLog es un diario de viaje privado que funciona sin conexión. Viajes, lugares, momentos, fotos y notas en una línea de tiempo con búsqueda. Sin cuenta.',
   nav: { home: 'Inicio de VoyageLog', language: 'Idioma', features: 'Funciones', search: 'Búsqueda', privacy: 'Privacidad', faq: 'Preguntas' },
   hero: {
-    title: 'Cada viaje, una línea de tiempo tranquila.',
+    title: 'Tu mundo, viaje a viaje.',
     lead: 'VoyageLog es un diario de viaje privado para tu teléfono. Guarda lugares, momentos, fotos y notas de cada viaje y encuéntralos de nuevo en segundos. Sin cuenta. Sin feed. Funciona sin conexión.',
     appStore: 'Descárgala en el App Store',
     googlePlay: 'Disponible en Google Play',
+  },
+  // visited, wish and add are the app's own strings (insights.*)
+  map: {
+    hint: 'Toca los países en los que has estado.',
+    note: 'En la app, tus viajes rellenan este mapa por ti.',
+    visited: 'Visitados',
+    wish: 'Quiero visitar',
+    add: 'Añadir país',
+    regions: ['Europa', 'Mundo', 'Asia', 'África', 'América', 'Oceanía'],
   },
   chapters: [
     {

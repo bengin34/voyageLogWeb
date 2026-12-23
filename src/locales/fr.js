@@ -11,10 +11,19 @@ export default {
     'VoyageLog est un carnet de voyage privé qui fonctionne hors ligne. Voyages, lieux, moments, photos et notes dans une chronologie où tout se retrouve. Sans compte.',
   nav: { home: 'Accueil VoyageLog', language: 'Langue', features: 'Fonctionnalités', search: 'Recherche', privacy: 'Confidentialité', faq: 'Questions' },
   hero: {
-    title: 'Chaque voyage, une chronologie tranquille.',
+    title: 'Votre monde, voyage après voyage.',
     lead: 'VoyageLog est un carnet de voyage privé pour votre téléphone. Gardez les lieux, les moments, les photos et les notes de chaque voyage, puis retrouvez-les en quelques secondes. Sans compte. Sans fil d’actualité. Fonctionne hors ligne.',
     appStore: 'Télécharger sur l’App Store',
     googlePlay: 'Disponible sur Google Play',
+  },
+  // visited, wish and add are the app's own strings (insights.*)
+  map: {
+    hint: 'Touchez les pays que vous avez visités.',
+    note: 'Dans l’app, vos voyages remplissent cette carte pour vous.',
+    visited: 'Visités',
+    wish: 'À visiter',
+    add: 'Ajouter un pays',
+    regions: ['Europe', 'Monde', 'Asie', 'Afrique', 'Amériques', 'Océanie'],
   },
   chapters: [
     {

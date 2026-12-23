@@ -11,10 +11,19 @@ export default {
     'VoyageLog, internet olmadan çalışan özel bir seyahat günlüğüdür. Geziler, yerler, anlar, fotoğraflar ve notlar tek bir aranabilir zaman çizelgesinde. Hesap gerekmez.',
   nav: { home: 'VoyageLog ana sayfa', language: 'Dil', features: 'Özellikler', search: 'Arama', privacy: 'Gizlilik', faq: 'Sorular' },
   hero: {
-    title: 'Her gezi, tek sakin zaman çizelgesi.',
+    title: 'Dünyanız, gezi gezi.',
     lead: 'VoyageLog, telefonunuz için özel bir seyahat günlüğü. Her gezideki yerleri, anları, fotoğrafları ve notları kaydedin, sonra saniyeler içinde yeniden bulun. Hesap yok. Akış yok. Çevrimdışı çalışır.',
     appStore: "App Store'dan indir",
     googlePlay: "Google Play'den indir",
+  },
+  // visited, wish and add are the app's own strings (insights.*)
+  map: {
+    hint: 'Gittiğiniz ülkelere dokunun.',
+    note: 'Uygulamada bu haritayı gezileriniz doldurur.',
+    visited: 'Gidilenler',
+    wish: 'Gitmek istediklerim',
+    add: 'Ülke ekle',
+    regions: ['Avrupa', 'Dünya', 'Asya', 'Afrika', 'Amerika', 'Okyanusya'],
   },
   chapters: [
     {

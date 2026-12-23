@@ -11,10 +11,19 @@ export default {
     'VoyageLog는 오프라인에서 쓰는 비공개 여행 일기 앱입니다. 여행, 장소, 순간, 사진, 메모를 검색 가능한 하나의 타임라인에 담아요. 계정은 필요 없어요.',
   nav: { home: 'VoyageLog 홈', language: '언어', features: '기능', search: '검색', privacy: '개인정보', faq: '자주 묻는 질문' },
   hero: {
-    title: '모든 여행을, 하나의 차분한 타임라인에.',
+    title: '나의 세계, 여행 하나하나.',
     lead: 'VoyageLog는 휴대폰에서 쓰는 비공개 여행 일기예요. 여행마다 장소, 순간, 사진, 메모를 저장하고, 필요할 때 몇 초 만에 다시 찾아보세요. 계정도, 피드도 없어요. 오프라인에서 작동해요.',
     appStore: 'App Store에서 다운로드',
     googlePlay: 'Google Play에서 받기',
+  },
+  // visited, wish and add are the app's own strings (insights.*)
+  map: {
+    hint: '가 본 나라를 눌러 보세요.',
+    note: '앱에서는 여행 기록이 이 지도를 채워 줘요.',
+    visited: '방문함',
+    wish: '가고 싶은 곳',
+    add: '국가 추가',
+    regions: ['유럽', '세계', '아시아', '아프리카', '아메리카', '오세아니아'],
   },
   chapters: [
     {
