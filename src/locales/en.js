@@ -11,10 +11,19 @@ export default {
     'VoyageLog is a private, offline-first travel journal. Keep trips, places, moments, photos and notes in one searchable timeline. No account needed.',
   nav: { home: 'VoyageLog home', language: 'Language', features: 'Features', search: 'Search', privacy: 'Privacy', faq: 'Questions' },
   hero: {
-    title: 'Every trip, one calm timeline.',
+    title: 'Your world, trip by trip.',
     lead: 'VoyageLog is a private travel journal for your phone. Save places, moments, photos and notes on each trip, then find any of them again in seconds. No account. No feed. Works offline.',
     appStore: 'Download on the App Store',
     googlePlay: 'Get it on Google Play',
+  },
+  // visited, wish and add are the app's own strings (insights.*)
+  map: {
+    hint: 'Tap the countries you have been to.',
+    note: 'In the app, your trips fill this map for you.',
+    visited: 'Visited',
+    wish: 'Want to visit',
+    add: 'Add country',
+    regions: ['Europe', 'World', 'Asia', 'Africa', 'Americas', 'Oceania'],
   },
   chapters: [
     {

@@ -11,10 +11,19 @@ export default {
     'VoyageLog 是一款离线优先的私密旅行日记 App。把旅程、地点、瞬间、照片和笔记收进一条可搜索的时间线，随时找回。无需注册账号，数据只保存在你的手机上。',
   nav: { home: 'VoyageLog 首页', language: '语言', features: '功能', search: '搜索', privacy: '隐私', faq: '常见问题' },
   hero: {
-    title: '每一次旅行，都在一条安静的时间线上。',
+    title: '你的世界，一程又一程。',
     lead: 'VoyageLog 是装在手机里的私密旅行日记。每次旅行都可以记下地点、瞬间、照片和笔记，之后几秒钟就能找回来。不用注册账号，没有信息流，离线也能用。',
     appStore: '在 App Store 下载',
     googlePlay: '在 Google Play 获取',
+  },
+  // visited, wish and add are the app's own strings (insights.*)
+  map: {
+    hint: '点一点你去过的国家。',
+    note: '在应用里，你的旅行会自动填满这张地图。',
+    visited: '已去过',
+    wish: '想去',
+    add: '添加国家',
+    regions: ['欧洲', '世界', '亚洲', '非洲', '美洲', '大洋洲'],
   },
   chapters: [
     {

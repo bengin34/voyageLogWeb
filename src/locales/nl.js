@@ -11,10 +11,19 @@ export default {
     'VoyageLog is een privé reisdagboek dat ook offline werkt. Bewaar reizen, plekken, momenten, foto’s en notities in één doorzoekbare tijdlijn. Geen account nodig.',
   nav: { home: 'VoyageLog startpagina', language: 'Taal', features: 'Functies', search: 'Zoeken', privacy: 'Privacy', faq: 'Vragen' },
   hero: {
-    title: 'Elke reis, één rustige tijdlijn.',
+    title: 'Jouw wereld, reis voor reis.',
     lead: 'VoyageLog is een privé reisdagboek voor je telefoon. Bewaar plekken, momenten, foto’s en notities bij elke reis en vind ze binnen een paar seconden terug. Geen account. Geen feed. Werkt offline.',
     appStore: 'Download in de App Store',
     googlePlay: 'Ontdek het op Google Play',
+  },
+  // visited, wish and add are the app's own strings (insights.*)
+  map: {
+    hint: 'Tik op de landen waar je bent geweest.',
+    note: 'In de app vullen je reizen deze kaart vanzelf.',
+    visited: 'Bezocht',
+    wish: 'Wil ik bezoeken',
+    add: 'Land toevoegen',
+    regions: ['Europa', 'Wereld', 'Azië', 'Afrika', 'Amerika', 'Oceanië'],
   },
   chapters: [
     {

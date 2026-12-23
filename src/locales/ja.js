@@ -11,10 +11,19 @@ export default {
     'VoyageLogは、オフラインで使えるプライベートな旅行日記アプリです。旅、場所、瞬間、写真、メモを、検索できるひとつのタイムラインに残せます。アカウント登録は不要です。',
   nav: { home: 'VoyageLog ホーム', language: '言語', features: '機能', search: '検索', privacy: 'プライバシー', faq: 'よくある質問' },
   hero: {
-    title: '旅のすべてを、静かなひとつのタイムラインに。',
+    title: 'あなたの世界を、旅ごとに。',
     lead: 'VoyageLogは、スマートフォンで使うプライベートな旅行日記です。旅ごとに場所、瞬間、写真、メモを保存しておけば、あとで数秒で見つかります。アカウントは不要。フィードもありません。オフラインで使えます。',
     appStore: 'App Storeでダウンロード',
     googlePlay: 'Google Playで入手',
+  },
+  // visited, wish and add are the app's own strings (insights.*)
+  map: {
+    hint: '行ったことのある国をタップしてください。',
+    note: 'アプリでは、旅の記録がこの地図を塗っていきます。',
+    visited: '訪問済み',
+    wish: '行ってみたい',
+    add: '国を追加',
+    regions: ['ヨーロッパ', '世界', 'アジア', 'アフリカ', '南北アメリカ', 'オセアニア'],
   },
   chapters: [
     {

@@ -143,7 +143,7 @@ const blogCss = `
 .post h1 { font-size: var(--step-head); margin-bottom: 0.75rem; }
 .post .meta { color: var(--muted); font-size: var(--step-small); margin-bottom: 2rem; display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; }
 .post .lead { font-size: var(--step-lead); font-weight: 300; line-height: 1.35; margin-bottom: 1.5rem; }
-.post h2 { font-size: clamp(1.5rem, 1.2rem + 1vw, 1.9rem); font-weight: 400; margin: 2.5rem 0 0.9rem; }
+.post h2 { font-size: clamp(1.5rem, 1.2rem + 1vw, 1.9rem); font-weight: 600; margin: 2.5rem 0 0.9rem; }
 .post h3 { font-size: 1.1em; font-weight: 600; margin: 1.75rem 0 0.5rem; }
 .post p, .post li { max-width: 40rem; }
 .post p { margin: 0 0 1rem; }
