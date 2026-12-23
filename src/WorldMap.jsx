@@ -1,5 +1,6 @@
 import { memo, useLayoutEffect, useRef } from 'react';
 import { frameView, project } from './geo';
+import disputed from './map-disputed.json';
 import { reducedMotion } from './useCountries';
 
 const FLIGHT_MS = 1400;
@@ -91,6 +92,7 @@ export default function WorldMap({ countries, focus, safe = FULL, visited = [], 
           {visited.map((code) => (
             <path key={code} className="map-visited" d={countries[code]} />
           ))}
+          <path className="map-neutral" d={disputed} />
           {line ? <path className="map-route" d={line} /> : null}
           {pins.map((point, i) => {
             const d = `M${project(point).join(' ')}h.001`;
