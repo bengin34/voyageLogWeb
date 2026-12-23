@@ -290,6 +290,7 @@ button {
 /* ---------- home: shared ---------- */
 
 .headline {
+  transition: none !important; /* the reduced-motion rule gives everything a tiny transition, which breaks measuring */
   font-size: var(--step-title);
   font-weight: 600;
   letter-spacing: -0.045em;
