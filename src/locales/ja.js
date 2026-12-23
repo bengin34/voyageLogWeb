@@ -157,7 +157,7 @@ export default {
     label: 'ブログ',
     title: 'VoyageLogブログ',
     metaTitle: 'VoyageLogブログ - 旅行日記、アプリ、街リスト',
-    description: '旅行日記を続けるコツ、自分に合ったアプリの選び方、訪れたい場所について、実用的な記事をお届けします。',
+    description: '旅行日記を続けるコツ、自分に合った旅行記録アプリの選び方、思い出をPDFに残す方法、季節ごとの旅先と街の選び方まで、旅の計画と記録に役立つ実用的な記事をお届けします。',
     updated: '更新',
     readTime: '分で読めます',
     contents: '目次',
