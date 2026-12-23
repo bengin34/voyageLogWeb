@@ -73,6 +73,7 @@ faq:                    # exactly 5 items; answers 18-110 words (ja/ko/zh: 40-26
 | france-winter | france-in-winter-paris-lyon-or-nice | France winter: Paris, Lyon or Nice city break |
 | greece-winter | greece-in-winter-athens-or-thessaloniki | Greece winter: Athens or Thessaloniki |
 | poland-winter | poland-in-winter-krakow-or-gdansk | Poland winter: Kraków or Gdańsk |
+| ensei-log | ensei-travel-log | JA only: logging trips to concerts and away games (遠征記録); map options, template, honest app split |
 
 ## Country and season guides (added 2026-10-30)
 - These are discovery articles, not app-comparison pages. Answer the destination question first with named places, realistic choices, a suggested pace, a weather alternative and a practical checklist.
