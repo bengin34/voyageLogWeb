@@ -19,6 +19,7 @@ import {
 } from './content';
 import featuredPosts from 'virtual:blog-featured';
 import { rememberLang } from './lang';
+import { REVIEWS } from './reviews';
 import { reducedMotion, useCountries } from './useCountries';
 import WorldMap from './WorldMap';
 
@@ -122,6 +123,47 @@ function useActiveChapter(count) {
   }, [count]);
 
   return active;
+}
+
+// Quotes in the page's language, with the reviewer's own words under every translation.
+function Reviews({ content }) {
+  const { title, note, quotes } = content.reviews;
+  const country = new Intl.DisplayNames([content.htmlLang], { type: 'region' });
+  const month = new Intl.DateTimeFormat(content.htmlLang, { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  return (
+    <section className="reviews" aria-labelledby="reviews-title">
+      <Headline id="reviews-title">{title}</Headline>
+      <ul>
+        {REVIEWS.map(({ code, name, date, lang, text }, index) => {
+          const quote = quotes[index] ?? text;
+          return (
+            <li key={name} className="rv">
+              <figure>
+                <blockquote>
+                  <p lang={quote === text ? lang : undefined} dir={quote === text ? 'ltr' : undefined}>{quote}</p>
+                  {quote === text ? null : (
+                    <p className="review-original" lang={lang} dir="ltr">
+                      {text}
+                    </p>
+                  )}
+                </blockquote>
+                <figcaption>
+                  <img src={`/assets/flags/${code.toLowerCase()}.svg`} alt="" width="44" height="44" loading="lazy" />
+                  <span>
+                    <b>{country.of(code)}</b>
+                    <span>
+                      <bdi>{name}</bdi>, {month.format(new Date(date))}
+                    </span>
+                  </span>
+                </figcaption>
+              </figure>
+            </li>
+          );
+        })}
+      </ul>
+      <p className="reviews-note">{note}</p>
+    </section>
+  );
 }
 
 function Phone({ src, alt, eager = false, className = '' }) {
@@ -457,6 +499,7 @@ function Hero({ content, lang, countries }) {
   };
 
   const safe = useMemo(() => (wide ? (rtl ? flip(SAFE_END) : SAFE_END) : SAFE_ALL), [wide, rtl]);
+  const flags = useMemo(() => [...visited, ...wished], [visited, wished]);
   const shown = mode === 'visited' ? visited : wished;
 
   return (
@@ -474,6 +517,7 @@ function Hero({ content, lang, countries }) {
           safe={safe}
           visited={visited}
           wished={wished}
+          flags={flags}
           onToggle={toggle}
           names={names}
         />
@@ -615,6 +659,8 @@ export default function App() {
           </div>
         </section>
 
+        <Reviews content={content} />
+
         <section className="more" aria-labelledby="more-title">
           <Photo className="more-photo" name="sagrada" alt={content.stage.photoAlt} width="1440" height="1920" />
           <div className="more-copy">
@@ -738,6 +784,8 @@ export default function App() {
           <a href="https://commons.wikimedia.org/wiki/File:Amalfi_Coast,_Amalfi,_Italy_(Unsplash_QVU_5fjXWe0).jpg">Amalfi: Jan Tielens, CC0</a>
           {' · '}
           <a href="https://www.naturalearthdata.com/">Natural Earth</a>
+          {' · '}
+          <a href="https://github.com/HatScripts/circle-flags">circle-flags</a>
         </span>
       </footer>
     </>

@@ -1,4 +1,4 @@
-// Regenerates src/map-data.json and src/map-disputed.json (the home page map) from Natural Earth, public domain.
+// Regenerates src/map-data.json, src/map-centers.json and src/map-disputed.json (the home page map) from Natural Earth, public domain.
 //   node scripts/build-map.mjs ne_50m_admin_0_countries.geojson ne_50m_admin_0_breakaway_disputed_areas.geojson
 // Source: https://github.com/nvkelso/natural-earth-vector/tree/master/geojson
 // Same source and country codes as the app's own visited-countries map.
@@ -78,14 +78,42 @@ function outline(polys) {
     .join('');
 }
 
+// Where a country's flag sits: the point of its largest part that is furthest from any border.
+function middle(ring) {
+  const xs = ring.map((p) => p[0]);
+  const ys = ring.map((p) => p[1]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  let best = [(x0 + x1) / 2, (y0 + y1) / 2, 0];
+  for (let i = 1; i < 32; i += 1) {
+    for (let j = 1; j < 32; j += 1) {
+      const x = x0 + ((x1 - x0) * i) / 32;
+      const y = y0 + ((y1 - y0) * j) / 32;
+      let inside = false;
+      let near = Infinity;
+      for (let a = 0, b = ring.length - 1; a < ring.length; b = a, a += 1) {
+        const [ax, ay] = ring[a];
+        const [bx, by] = ring[b];
+        if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) inside = !inside;
+        const t = Math.max(0, Math.min(1, ((x - ax) * (bx - ax) + (y - ay) * (by - ay)) / ((bx - ax) ** 2 + (by - ay) ** 2 || 1)));
+        near = Math.min(near, Math.hypot(x - ax - t * (bx - ax), y - ay - t * (by - ay)));
+      }
+      if (inside && near > best[2]) best = [x, y, near];
+    }
+  }
+  return best.slice(0, 2).map((n) => Math.round(n * 10) / 10);
+}
+
+const centers = {};
 const out = {};
 for (const code of Object.keys(polygons).sort()) {
   const sorted = polygons[code].sort((a, b) => area(b[0]) - area(a[0]));
   // Tiny countries keep their largest island, whatever its size.
   const kept = sorted.filter((poly, i) => i === 0 || area(poly[0]) > (inEurope(poly[0]) ? 0.25 : 2));
   out[code] = outline(kept);
+  centers[code] = middle(kept[0][0]);
 }
 writeFileSync(new URL('../src/map-data.json', import.meta.url), JSON.stringify(out));
+writeFileSync(new URL('../src/map-centers.json', import.meta.url), JSON.stringify(centers));
 
 const neutral = JSON.parse(readFileSync(process.argv[3], 'utf8')).features.filter(({ properties }) => isNeutral(properties));
 const names = neutral.map(({ properties }) => properties.BRK_NAME);
