@@ -353,7 +353,7 @@ button {
 }
 
 .chip:hover {
-  background: #dfd1c0;
+  background-color: #dfd1c0;
 }
 
 .chip:active {
@@ -428,6 +428,28 @@ button {
   stroke: var(--sea);
   stroke-width: 1px;
   stroke-dasharray: 2 3;
+}
+
+/* a flag keeps its screen size at every zoom: pops up large, then settles as a pin */
+.map-flag {
+  --size: 22;
+  pointer-events: none;
+  transform: scale(calc(var(--px) * var(--size)));
+  animation: flag-in 1500ms var(--ease) both;
+}
+
+.map-flag circle {
+  fill: var(--ground);
+}
+
+@keyframes flag-in {
+  from {
+    transform: scale(0);
+  }
+  25%,
+  60% {
+    transform: scale(calc(var(--px) * 76));
+  }
 }
 
 @keyframes colour-in {
@@ -602,8 +624,19 @@ button {
 }
 
 select.chip {
-  max-width: 12rem;
+  max-width: 13rem;
+  padding-inline-end: 40px;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%2312303c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 12px 8px;
+  text-overflow: ellipsis;
   cursor: pointer;
+}
+
+[dir='rtl'] select.chip {
+  background-position: left 16px center;
 }
 
 /* ---------- the flight ---------- */
@@ -687,14 +720,14 @@ select.chip {
   justify-content: space-between;
   gap: 2rem;
   height: max(100svh, 720px);
-  padding: clamp(4rem, 10vh, 6rem) calc(var(--pad) + 2vw) 0 var(--pad);
+  padding: clamp(3rem, 8vh, 6rem) calc(var(--pad) + 2vw) clamp(3rem, 8vh, 6rem) var(--pad);
   background: #2b2a2e;
   color: #fff;
   overflow: hidden;
 }
 
 [dir='rtl'] .dawn {
-  padding: clamp(4rem, 10vh, 6rem) var(--pad) 0 calc(var(--pad) + 2vw);
+  padding: clamp(3rem, 8vh, 6rem) var(--pad) clamp(3rem, 8vh, 6rem) calc(var(--pad) + 2vw);
 }
 
 .dawn .cover {
@@ -712,7 +745,8 @@ select.chip {
 
 .dawn .device {
   position: relative;
-  width: min(30vw, 400px);
+  align-self: center;
+  height: min(100%, 860px, 72vw);
 }
 
 /* ---------- search ---------- */
@@ -865,6 +899,61 @@ select.chip {
 
 .insights-copy {
   padding-block: var(--room);
+}
+
+/* ---------- reviews ---------- */
+
+.reviews {
+  padding: var(--room) var(--pad);
+}
+
+.reviews ul {
+  list-style: none;
+  margin: 4rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4rem clamp(2rem, 7vw, 8rem);
+}
+
+.reviews figure {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  height: 100%;
+}
+
+.reviews blockquote {
+  margin: 0;
+}
+
+.reviews blockquote p:first-child {
+  font-size: clamp(1.5rem, 1.1rem + 1.1vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.reviews .review-original {
+  margin-top: 0.75rem;
+}
+
+.reviews figcaption {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  line-height: 1.35;
+}
+
+.reviews figcaption b {
+  display: block;
+  font-weight: 600;
+}
+
+.reviews-note {
+  margin-top: 4rem;
+  max-width: 44rem;
 }
 
 /* ---------- more ---------- */
@@ -1222,10 +1311,12 @@ select.chip {
   }
 
   .dawn .device {
+    height: auto;
     width: min(62vw, 300px);
     margin: 3rem auto -9rem;
   }
 
+  .reviews ul,
   .search,
   .insights,
   .more,

@@ -136,6 +136,16 @@ export default {
       { t: 'PDF and image', b: 'a trip, a city or a best-of list as a card to share' },
     ],
   },
+  reviews: {
+    title: 'Travellers in six countries',
+    note: 'Public App Store reviews, some shortened. We have not checked ourselves whether the authors used the app.',
+    quotes: [
+      'I travel a lot and have tried so many apps, but VoyageLog is by far the best.',
+      'This application is beautiful, aesthetic and very fluid.',
+      'It is really nice to see all my trips together. I can find old memories instantly.',
+      'I also love the search feature, which makes it super easy to find places while I’m exploring.',
+    ],
+  },
   languages: {
     title: 'Speaks your language.',
     body: 'VoyageLog is translated into more than thirty languages, including right-to-left layouts for Arabic and Hebrew.',

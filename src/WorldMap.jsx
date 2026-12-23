@@ -1,5 +1,6 @@
 import { memo, useLayoutEffect, useRef } from 'react';
 import { frameView, project } from './geo';
+import centers from './map-centers.json';
 import disputed from './map-disputed.json';
 import { reducedMotion } from './useCountries';
 
@@ -25,6 +26,7 @@ function useCamera(focus, safe) {
     const put = (next) => {
       if (!next) return;
       view.current = next;
+      node.style.setProperty('--px', next[2] / node.parentElement.clientWidth); // map units per screen pixel
       node.setAttribute('viewBox', next.map((n) => n.toFixed(2)).join(' '));
     };
 
@@ -69,7 +71,7 @@ const Tappable = memo(function Tappable({ countries, names }) {
 });
 
 /* Decorative for assistive tech: every map has its content next to it as text or controls. */
-export default function WorldMap({ countries, focus, safe = FULL, visited = [], wished = [], pins = [], lit, route, onToggle, names }) {
+export default function WorldMap({ countries, focus, safe = FULL, visited = [], wished = [], pins = [], flags = [], lit, route, onToggle, names }) {
   const svg = useCamera(focus, safe);
   const line = route?.map((point, i) => `${i ? 'L' : 'M'}${project(point).join(' ')}`).join('');
 
@@ -103,6 +105,14 @@ export default function WorldMap({ countries, focus, safe = FULL, visited = [], 
               </g>
             );
           })}
+          {flags.map((code) => (
+            <g key={code} transform={`translate(${centers[code].join(' ')})`}>
+              <g className="map-flag">
+                <circle r=".56" />
+                <image href={`/assets/flags/${code.toLowerCase()}.svg`} x="-.5" y="-.5" width="1" height="1" />
+              </g>
+            </g>
+          ))}
         </>
       ) : null}
     </svg>

@@ -136,6 +136,16 @@ export default {
       { t: 'PDF ve görsel', b: 'bir gezi, bir şehir ya da bir en iyi listesi, paylaşılacak kart olarak' },
     ],
   },
+  reviews: {
+    title: 'Altı ülkeden gezginler',
+    note: 'App Store’daki herkese açık yorumlar, bazıları kısaltıldı. Yazanların uygulamayı kullanıp kullanmadığını ayrıca kontrol etmedik.',
+    quotes: [
+      'Çok seyahat ediyorum ve pek çok uygulama denedim ama VoyageLog açık ara en iyisi.',
+      'Bu uygulama güzel, estetik ve çok akıcı.',
+      'Seyahatlerimi toplu şekilde görmek oldukça güzel. Eski anıları anında bulabiliyorum.',
+      'Arama özelliğini de çok seviyorum, gezerken yerleri bulmayı çok kolaylaştırıyor.',
+    ],
+  },
   languages: {
     title: 'Sizin dilinizi konuşur.',
     body: 'VoyageLog otuzdan fazla dile çevrildi; Arapça ve İbranice için sağdan sola düzen de dahil.',
