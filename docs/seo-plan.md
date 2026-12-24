@@ -249,3 +249,19 @@ Aşağıdaki tarihler çalışma takvimidir; indekslenme süresi, arama hacmi ve
 Her rehber için yayın tarihi, hedef dil/ülke, GSC gösterimleri, sorgular ve tıklamalar; Plausible'da girişler ve mağaza çıkış tıklamaları ayrı izlenir. Gösterim ile kurulum aynı şey değildir. Mağaza çıkış tıklaması kurulum olarak raporlanmaz.
 
 İlk kontrol, gerçek yayın tarihinden 28 gün sonra; ikinci kontrol 56 gün sonra yapılır. Mevsim nedeniyle henüz talep almayan bir sayfa yalnızca erken dönem tıklamasıyla başarısız sayılmaz. Önce indekslenme, sorgu eşleşmesi ve içerik kalitesi kontrol edilir. Sonra genişletme, yerelleştirme veya yeniden yazım kararı verilir. Ölçüm başlamadan trafik tahmini veya kazanılmış sıralama yazılmaz.
+
+## 10. İlkbahar/yaz 2027 dalgası (24 Aralık 2026, MEN-4524)
+
+Plandaki açık konular bittiği için 5 yeni konu eklendi ve 14 dilde yayınlandı. Sinyal: mevsimlik destinasyon rehberleri gösterim alıyor (GSC, MEN-4423). Arama hacmi ölçülmedi.
+
+| key | Ana sorgu (EN) | Özgün fayda | Durum |
+|---|---|---|---|
+| italy-spring-city-guide | Italy in spring: Rome, Florence or Naples | tek üs seçimi, yağmur planı | yayında (14 dil) |
+| portugal-spring-city-guide | Portugal in spring: Lisbon or Porto | iki üs karşılaştırması, 3/4/6 gün | yayında (14 dil) |
+| switzerland-summer-base-guide | Switzerland in summer: where to stay | Luzern / Interlaken / Lugano, bulutlu gün planı | yayında (14 dil) |
+| austria-summer-base-guide | Austria in summer: Salzburg or Wolfgangsee | şehir mi göl mü | yayında (14 dil) |
+| iceland-summer-guide | Iceland in summer: Reykjavík base or road trip | üs vs. yol gezisi, F yolu kontrolü | yayında (14 dil) |
+
+Kaynak kontrolü (24 Aralık 2026, açılıp okunan sayfalar): italia.it (Roma, Floransa, Napoli); visitlisboa.com/en/places; backoffice.visitporto.travel/pt-PT/porto-in-1-day; myswitzerland.com (Luzern); interlaken.swiss/en; luganoregion.com/en; austria.info (Wolfgangsee); salzburg.info (top10, festival); visiticeland.com (June guide); safetravel.is (highland driving). Açılamayan: visitportugal.com (bot koruması), myswitzerland Interlaken/Lugano (406), innsbruck.info (403), visitalgarve.pt (içerik boş); Algarve ve Innsbruck yazıya alınmadı.
+
+Sırada (açık): İtalya yaz, Hırvatistan yaz, Norveç yaz ve İskoçya ilkbahar rehberlerinin (yalnız EN) 13 dile yerelleştirilmesi.
