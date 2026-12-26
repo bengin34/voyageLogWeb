@@ -1,5 +1,19 @@
 # Country and season content: first editorial batch
 
+## MEN-4561 source checks (2026-12-26)
+
+Five EN guides exist; 13 additional locales per guide remain. Destination checks for localization:
+
+| Guide | Official pages checked | Supported details |
+|---|---|---|
+| Italy summer | [Italia.it Bologna](https://www.italia.it/en/emilia-romagna/bologna), [Italia.it Genoa](https://www.italia.it/en/liguria/genoa), [Visit Sirmione](https://visitsirmione.com/en/) | Bologna porticoes; Genoa old city and port; Sirmione as Garda town. Existing source checks below. |
+| Croatia summer | [Visit Split](https://visitsplit.com/en/448/diocletian-palace), [Zadar Tourist Board](https://zadar.travel/attractions/attractions/sea-organ), [Dubrovnik Tourist Board](https://tzdubrovnik.hr/sp/ku/lang/en/get/news_kongresni/81141/top_5_mustsee_attractions_in_dubrovnik.html) | Diocletian Palace; Sea Organ; Dubrovnik walls and Stradun. |
+| Norway summer | [Visit Norway Oslo](https://www.visitnorway.com/places-to-go/eastern-norway/oslo/summer/), [Visit Norway Bergen](https://www.visitnorway.com/places-to-go/fjord-norway/bergen/summer/) | Oslo MUNCH and opera; Bergen Fløyen and fjord setting. |
+| Scotland spring | [VisitScotland Edinburgh](https://www.visitscotland.com/places-to-go/edinburgh), [VisitScotland Glasgow](https://www.visitscotland.com/places-to-go/glasgow) | Edinburgh spring city visit; Glasgow museum alternatives. |
+| Italy winter | [Italia.it Rome](https://www.italia.it/en/lazio/roma), [Italia.it Florence](https://www.italia.it/en/tuscany/florence), [Italia.it Venice](https://www.italia.it/en/veneto/venice) | Capitoline Museums; Florence art museums; Venice museum options. |
+
+No live schedules, prices, weather guarantees or journey times verified. Recheck operators for any time-sensitive detail introduced during localization.
+
 Date: 2026-10-30. Requested direction: country-specific marketing articles across the seasons, alongside product-intent articles. Publication explicitly requested by the owner on 2026-10-30; deployment completion is recorded in GitHub Actions. No ad spend or tracking change is included.
 
 ## Scope and information gain
