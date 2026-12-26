@@ -51,3 +51,12 @@
 - Fixed: DE Germany winter title/description/H1/intro target `städtetrip januar`; 2 internal links to DE Switzerland guide; JA journal apps intro + description answer 行った場所/遠征 queries (title kept: page has 100 clicks).
 - REVENUE THIN `/support/`, `/impressum/`: legal/contact pages, left as is. FLUFF DESCRIPTION 2 (`zh/blog`, `impressum`): fine.
 - Left (top): 1) E1 title shortening, GSC data now exists; 2) `en/best-travel-journal-apps` pos 62.6 (111 impr); 3) `en/polarsteps-alternatives` pos 23.2 (83 impr); 4) `en/countries-visited-tracker` pos 57.6 (62 impr); 5) thin support/impressum.
+
+## 2026-12-26 (MEN-4556)
+- Crawl: 580 URLs. FATAL 0 · REVENUE 2 · FLUFF 0
+- GSC: 435 clicks · 12766 impr
+- Fixed: nothing
+- Left: 1) thin support/impressum (legal/contact); 2) E1 title experiment; 3) measure MEN-4423 page edits
+- New vs last run: +71 URLs; THIN 2 unchanged. Crawler reports only actionable issues; prior FLUFF count not comparable.
+- GSC: 942 rows excluding fragments; 6 page-2 rows on 3 pages. JA/DE pages edited MEN-4423; wait for 28-day result.
+- Low CTR: 4 rows (median 3.2%, ≥20 impressions). JA page edited MEN-4423; RU Malta 21 impressions too small for rewrite.
