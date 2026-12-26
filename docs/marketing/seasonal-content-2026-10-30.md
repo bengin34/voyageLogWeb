@@ -14,6 +14,8 @@ Five EN guides exist; 13 additional locales per guide remain. Destination checks
 
 No live schedules, prices, weather guarantees or journey times verified. Recheck operators for any time-sensitive detail introduced during localization.
 
+MEN-4570 ES Italy summer query checks (2026-12-26): searched `Italia en verano Bolonia Génova lago de Garda itinerario una semana`, official Italian tourism Spanish pages for [Bologna porticoes](https://www.italia.it/es/emilia-romana/bolonia/que-hacer/porticos-de-bolonia), [Genoa old city](https://www.italia.it/es/liguria/genova/guia-historia-curiosidades) and [Porto Antico](https://www.italia.it/es/liguria/genova/genova-puerto-antiguo). Supports named sights and framing; no live ferry, weather, admission or transfer claims.
+
 Date: 2026-10-30. Requested direction: country-specific marketing articles across the seasons, alongside product-intent articles. Publication explicitly requested by the owner on 2026-10-30; deployment completion is recorded in GitHub Actions. No ad spend or tracking change is included.
 
 ## Scope and information gain
