@@ -15,12 +15,12 @@ faq:
   - q: "What is the most private travel journal app?"
     a: "If you want your journal kept on your device without an account, VoyageLog and an unsigned-in Day One journal both allow that. VoyageLog is organised by trip; Day One is a general diary. Day One also offers encrypted cloud backup with a free account and multi-device sync on a paid plan. Choose based on whether trip structure or long-form writing matters more."
   - q: "Which Polarsteps alternative is best for Android?"
-    a: "All six options here have Android apps. FindPenguins is closest if you want automatic route tracking. Wanderlog suits planning stops and sharing an itinerary. VoyageLog suits a private, manual trip journal without an account. Day One and Journey suit longer writing, while Journi centres on photos and books."
+    a: "All six options here have Android apps. FindPenguins is closest if you want automatic route tracking. Wanderlog combines shared planning with a photo trip journal and GPS-logged stops. VoyageLog suits a private, manual trip journal without an account. Day One and Journey suit longer writing, while Journi centres on photos and books."
 ---
 
 # Polarsteps Alternatives: 6 Apps Like Polarsteps
 
-The best Polarsteps alternative depends on what you want to keep: an automatic route, a plan for the next trip, a photo book or a private diary. These six apps like Polarsteps cover those jobs differently. FindPenguins is closest to its tracker; Wanderlog is for planning; Journi leads toward a book. VoyageLog, Day One and Journey put writing ahead of a route line. We make VoyageLog, so read its entry with that in mind.
+The best Polarsteps alternative depends on what you want to keep: an automatic route, a plan for the next trip, a photo book or a private diary. These six apps like Polarsteps cover those jobs differently. FindPenguins is closest to its tracker; Wanderlog combines planning with a photo journal and GPS-logged stops; Journi leads toward a book. VoyageLog, Day One and Journey put writing ahead of a route line. We make VoyageLog, so read its entry with that in mind.
 
 ## Six Polarsteps alternatives at a glance
 
@@ -28,7 +28,7 @@ The best Polarsteps alternative depends on what you want to keep: an automatic r
 |---|---|---|---|---|
 | VoyageLog | Private trip journal | Map of places you save, no automatic track | No | Journal works offline; free data backup, Pro JSON, Excel and media ZIP |
 | FindPenguins | Automatic route and sharing | Background tracker, including flights | Yes to record trips | Tracker works offline; printed travel book available |
-| Wanderlog | Planning stops with others | Planned itinerary and mapped stops | Web planning can start without one | Full offline access and map export are Pro features |
+| Wanderlog | Shared planning and photo trip journal | Planned itinerary; GPS tracking can add visited stops automatically | Web planning can start without one | Full offline access and map export are Pro features |
 | Journi | Photo diary and book | Maps built from photo locations | Mobile journal can start without one; sharing and checkout need one | Offline use in mobile app; Dropbox and Google Drive backup need PLUS |
 | Day One | Long-form diary | Location on entries, no automatic trip route | No for local writing | Offline writing; PDF, JSON and text export on free plan |
 | Journey | Diary across phone and desktop | Entry locations on a map, no automatic trip route | Account for cloud sync | Desktop and web access; export options vary by membership |
@@ -107,21 +107,21 @@ Best for: long-haul travellers who want the tracker model and either prefer this
 
 ## 3. Wanderlog
 
-Wanderlog starts before the trip. Add places to an itinerary, arrange days, put stops on a map and invite someone else to edit the plan. That makes it useful when the problem with Polarsteps is its planning workflow. A planned route is not a GPS record of where you actually walked.
+Wanderlog starts before the trip. Add places to an itinerary, arrange days, put stops on a map and invite someone else to edit the plan. During the trip, you can turn your camera roll into a photo journal and use GPS tracking to add visited stops automatically, or log them by hand. Its planned itinerary and its record of visited stops serve different purposes.
 
 **Pros**
 
 - Day-by-day itinerary, mapped stops and shared planning in one place.
+- Photo trip journal with GPS-logged or manually added stops.
 - Available on the web, iPhone and Android.
 - You can start planning on the web without creating an account.
 
 **Cons**
 
-- No automatic travel diary or background route tracker. You add the places and plan yourself.
 - Full offline access and export to Google Maps are Pro features. Older Wanderlog help pages disagree about what the free app keeps offline, so check the current app before depending on it without signal.
 - A strong plan can still leave you with no notes about what happened at each stop.
 
-Best for: friends building a shared itinerary before departure, or a road trip with many stops to arrange.
+Best for: friends building a shared itinerary before departure and a photo journal of places visited.
 
 ## 4. Journi
 
