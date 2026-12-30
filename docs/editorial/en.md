@@ -332,6 +332,22 @@ Desk notes for this session (2026-10-24): all 11 articles edited in alphabetical
 
 **Checks:** check-blog all clear, guard clean, 1,842 words, updated 2026-10-24, title unchanged
 
+## polarsteps-alternatives refresh, 2026-12-30 (MEN-4642)
+
+**Query check:** EN searches `apps like Polarsteps`, `Polarsteps alternatives` on 2026-12-30 returned comparison pages spanning trackers, planners, books and journals. Examples: https://gosortie.app/blog/best-polarsteps-alternatives and https://travelmap3d.com/guides/polarsteps-alternatives/ . Broad comparison placed before the privacy discussion.
+
+**Maker pages opened 2026-12-30:**
+- Polarsteps: offline tracking and offline step edits https://support.polarsteps.com/hc/en-us/articles/24266379026066-Does-Polarsteps-work-offline ; self-service JSON/photo/route archive https://support.polarsteps.com/hc/en-us/articles/24266264821138-How-can-I-export-a-copy-of-my-data ; default followers visibility https://support.polarsteps.com/hc/en-us/articles/24267891448850-Who-can-see-my-Polarsteps-account-and-trips
+- FindPenguins: tracker works offline, detects flights, book https://findpenguins.com/ ; registration for recording https://support.findpenguins.com/hc/en-us/articles/360014103293-Learn-about-the-basics ; no subscription https://support.findpenguins.com/hc/en-us/articles/360013914533-Is-FindPenguins-free
+- Wanderlog: itinerary, map, collaboration, iOS/Android/web, Pro offline and map export https://wanderlog.com/ and https://wanderlog.com/pro ; web planning without account https://wanderlog.com/blog/faq/
+- Journi: photo locations, maps, book https://www.journiapp.com/blog ; offline mobile use https://apps.apple.com/us/app/journi-blog-travel-tracker/id884030844 ; mobile journal without registration, sharing/checkout require registration https://support.journiapp.com/hc/en-us/articles/5272570466589-What-can-I-do-without-registration ; external backup paid https://support.journiapp.com/hc/en-us/articles/5264811689629-How-to-backup-my-Journi
+- Day One: Basic one photo, free export, one-device backup, paid multi-device sync https://dayoneapp.com/guides/premium-subscription/day-one-pricing-features-guide/ ; no-account local journal https://dayoneapp.com/privacy-faqs/ ; offline writing https://dayoneapp.com/guides/getting-started-with-day-one/backup-and-sync-options-on-ios-and-macos/ ; location and weather https://dayoneapp.com/guides/settings/automatically-add-your-location-to-new-entries/
+- Journey: platforms, map view, media and export https://support.journey.cloud/en/categories/journey-basics/articles/what-is-journey ; sync sign-in https://support.journey.cloud/en/categories/id%3AeCdfNCGBx1JhFkATBpcd/articles/how-to-add-a-cloud-sync ; free and paid limits https://support.journey.cloud/en/categories/purchase-payment/articles/journey-license-comparison
+- VoyageLog: `src/locales/en.js`, checked 2026-12-30; manual trip map, local storage, free data backup, Pro exports. `docs/blog-brief.md` confirms offline trip map only shows saved places.
+- Google Maps Timeline note: on-device history and optional encrypted backup https://support.google.com/maps/answer/6258979
+
+**Cut or corrected:** Google Maps Timeline moved outside six-app list; Polarsteps export updated from request-only to self-service; Day One free backup added; Journi account requirement narrowed; unsupported absence claims about ratings/stats removed; Wanderlog free offline access left unspecified because older maker pages conflict with current Pro page. No prices or trial claims.
+
 ## print-travel-journal-pdf, 2026-10-24
 
 **Verdict:** Publish after edits

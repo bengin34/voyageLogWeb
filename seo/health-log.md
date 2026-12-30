@@ -1,5 +1,10 @@
 # SEO health log
 
+## 2026-12-30 (MEN-4642)
+- GSC baseline 2026-11-29..12-26: `/en/blog/polarsteps-alternatives/` 81 impressions, 0 clicks, avg position 23.2. Queries: `apps like polarsteps` 44 impressions, position 21.7; `polarsteps alternative` 29 impressions, position 27.2.
+- Fixed: broad six-app comparison in title, H1, description and first screen; Wanderlog added for planning intent; current maker claims checked in `docs/editorial/en.md`; two contextual EN guide links added.
+- Outcome: page avg position and clicks in GSC; check by 2027-01-27 (MEN-4643). Ranking change unmeasured at publish time.
+
 ## 2026-11-23 (MEN-1114)
 - Crawl `bin/seo-crawl https://getvoyagelog.app`: 343 URLs. FATAL 0 · REVENUE 2 · FLUFF 120 (TITLE 108, DESCRIPTION 12). First entry, no prior baseline.
 - REVENUE THIN: `/support/` (58 words), `/impressum/` (46 words): legal/contact pages, left as is.

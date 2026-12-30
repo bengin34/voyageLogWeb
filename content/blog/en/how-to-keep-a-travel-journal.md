@@ -36,6 +36,8 @@ The fix is to move the writing to the moment itself and to shrink it until it fi
 
 The system works in a notebook, in a notes app or in a journal app built around it.
 
+If you are choosing between an automatic route tracker and a manual diary, the [Polarsteps alternatives comparison](/en/blog/polarsteps-alternatives/) shows which apps record your route and which ask you to save each place yourself.
+
 ### 1. Capture while you are still standing there
 
 Write the entry at the table, on the bridge, in the museum lobby, before you move on. Not at dinner, not at the hotel. The entry is not a reflection on the place; it is a note from inside it. This single habit does more for a travel journal than everything else combined, because the detail that makes an entry worth rereading is the one you only have for about ten minutes.
