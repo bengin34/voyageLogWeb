@@ -26,7 +26,7 @@ Every prompt here fits into one of two kinds of entry. A **place** is somewhere 
 
 Practically: answers to the "places" prompts become place entries. Answers to the "moments" and "people" prompts become moment entries. Logistics answers go into the notes of the place they belong to, or into a moment tagged "tip". Do not try to answer all 50 on one trip. Two to four a day, chosen because they match what just happened, is the whole method.
 
-The prompts work in a paper notebook, a notes app or a journal app. [VoyageLog](/), the app we make, is built around the place-and-moment split, so each answer is a title, a rating and one line of notes, but nothing below needs it.
+The prompts work in a paper notebook, a notes app or a journal app. [VoyageLog](/), the app we make, is built around the place-and-moment split, so each answer is a title, a rating and one line of notes, but nothing below needs it. If you want an automatic trip map instead, compare [apps like Polarsteps](/en/blog/polarsteps-alternatives/) before choosing where to keep these answers.
 
 ## Before you leave and the first day
 
