@@ -120,7 +120,7 @@ The last day is the one chance to compare the trip you planned with the trip you
 45. The one place you have already recommended to someone: who asked, and what did you say?
 46. Your top three places from the trip, in order. Reorder them when you change your mind.
 
-A journal nobody rereads is storage. These four force one rereading, which is usually enough to start the habit. Prompt 46 is a best-of list, and it is the thing you will actually send when a friend asks what to do in Barcelona. If your app has a trip map or a year-end look back, this is the week to open it; if you are on paper, flick through once and put a dot next to the entries that still land.
+A journal nobody rereads is storage. These four force one rereading, which is usually enough to start the habit. Prompt 46 is a best-of list, and it is the thing you will actually send when a friend asks what to do in Barcelona. For a longer look back, use the [travel year in review template](/en/blog/travel-year-in-review/) to turn those answers into an annual recap. If you are on paper, flick through once and put a dot next to the entries that still land.
 
 ## Travel journal prompts for kids and family trips
 

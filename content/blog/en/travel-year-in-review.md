@@ -1,8 +1,8 @@
 ---
-title: "Travel year in review: turn a year of trips into a useful recap"
-description: "Make a travel year in review from trips, photos and notes. Use a month-by-month checklist, honest counts and a short template you can keep private."
+title: "Travel Year in Review: Vacation and Trip Recap Templates"
+description: "Make a travel year in review with an annual template and example. Recapping one vacation? Use the separate trip recap template for photos, memories and lessons."
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2027-01-01
 lang: en
 key: year-in-review
 faq:
@@ -18,9 +18,9 @@ faq:
     a: "No. A private note, a page in a notebook or a small selection of journal entries can be the finished recap. If you share a version, review dates, accommodation details and photos of other people first. Keep the private original separate."
 ---
 
-# Travel year in review: keep the memories, not just the numbers
+# Travel Year in Review: Vacation and Trip Recap Templates
 
-A travel year in review is a short record of where you went, what stayed with you and what you would do differently next time. Start with your trips in date order, choose a handful of specific memories, then add a few honest counts if they help. You do not need a trip every month, an international flight or a public post.
+A travel year in review is a short record of the trips you took across a year, the memories that stayed and what you would change next time. List your trips by month, choose a few moments, then add counts only if your records support them. If you want a vacation recap for one journey, skip to the [single-trip recap template](#a-vacation-or-trip-recap-template-for-one-journey). You do not need a trip every month or a public post.
 
 The useful version answers questions your camera roll cannot answer on its own. Why did you return to that diner? What made a rainy weekend in Portland worth keeping? Which part of the family visit would you leave more time for next year? A recap can hold those answers without becoming a complete autobiography.
 
@@ -78,7 +78,7 @@ Travel spending deserves its own care. If you have complete records, you can cal
 
 In VoyageLog, Insights includes counts such as trips, cities, countries, photos and days away. Those figures depend on what you saved. Use them as a starting point for reflection, not as proof that you traveled more or better than anyone else. A recap without statistics is still a recap.
 
-## A short travel year-in-review template
+## Travel year in review template and example
 
 Copy these headings into your own notes. This is a writing template, not a set of required app fields. Keep the answers short on the first pass, then expand only the parts you want to reread.
 
@@ -91,9 +91,27 @@ Copy these headings into your own notes. This is a writing template, not a set o
 - **Optional counts:** clearly labeled totals based on the records you actually have.
 - **Private details to remove:** anything that should not appear in a shared copy.
 
-For example, the change might be “stay two nights rather than one when visiting family.” The repeat might be “take one walk without looking for a sight.” Both are more specific than “travel more.” You do not need to decide next year's itinerary to learn something from this year's trips.
+**Example, using invented trips:** “Period: January to December 2026. February: weekend in Chicago; May: family visit in Asheville; August: cabin stay. Place to return to: the trail near the cabin, because the morning walk was quiet. Moment without a photo: everyone stayed on the porch after dinner in Asheville. Change: allow two nights for the family visit. Repeat: leave one morning without plans. Counts: three trips listed in these notes; other travel may be unrecorded.” This is a sample answer, not a record of places we visited or a figure from VoyageLog.
+
+Keep the period and scope beside the numbers. If you only recorded trips since July, the heading could say “July to December” rather than implying a complete year. The example's change and repeat give the recap a use beyond counting destinations.
 
 Keep a rough original. A tidy version is useful, but do not edit every uncertain memory into a confident statement. If you later find the missing note, you can correct it. The [travel journal prompts](/en/blog/travel-journal-prompts/) offer more questions when one of these headings leaves you stuck.
+
+## A vacation or trip recap template for one journey
+
+A trip recap covers one vacation, weekend or visit. Use the same records, but follow the days of that journey instead of twelve months. A few photos with captions can support the story; they do not have to carry it alone. Copy these headings into a note or use them as captions for a small photo selection:
+
+- **Trip and dates:** where you went and the dates you can confirm.
+- **Why you went:** the visit, rest or event that started the trip.
+- **Three stops or moments:** put them in the order they happened; note one detail for each.
+- **One photo and caption:** choose a picture that needs a sentence to explain it, or use a text-only memory.
+- **What changed:** a surprise, a missed plan or a thing you learned.
+- **What you would repeat:** one place, pace or choice for a future trip.
+- **Private version:** remove addresses, booking details and other people's photos before sharing.
+
+**Example, using an invented weekend:** “Asheville, May, Friday to Sunday. Went to see family. Friday: dinner ran late because we kept talking. Saturday: a short walk before everyone woke up. Sunday: stayed on the porch after lunch instead of rushing out. Photo caption: the empty porch after everyone went inside. Next time: stay another night. Repeat: leave the first morning unplanned.” The places and events here are illustrative, not a firsthand account.
+
+For a photo carousel, the trip and dates can be the first caption, followed by the three moments and a final “next time” note. For a private journal, leave the same details in prose. Neither format requires an automated route, a video export or a perfect day-by-day log.
 
 ## Keep a private recap and a separate shareable version
 

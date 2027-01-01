@@ -138,7 +138,7 @@ A journal nobody rereads is just storage. A few ways to make the rereading happe
 - **Search by craving.** The best way back into an old trip is a word: pizza, sunrise, Vienna. Search finds the entry, and the entry brings the day with it.
 - **Build the lists.** After a trip, pull the 5s into a best-of list. Best three meals, best view. The list is what you will send to friends who ask what to do in Prague, and making it is a pleasant hour.
 - **Look at the map.** Every place with a location, on one map of everywhere you have been, is a different kind of memory from the timeline. The gaps are as interesting as the clusters.
-- **Do the year-end look back.** Once a year, scroll the whole year in order. Count the trips, cities and countries. You will be surprised by how much happened and how much you had already half forgotten.
+- **Do the year-end look back.** Once a year, scroll your recorded trips in order. Use the [travel year in review and trip recap templates](/en/blog/travel-year-in-review/) to choose memories and label any counts by the period you actually recorded.
 - **Welcome the on-this-day nudge.** A reminder that a year ago today you were standing in a particular square is a small, good thing, and it tends to prompt the next trip.
 
 ## A worked example
