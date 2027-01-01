@@ -65,3 +65,10 @@
 - New vs last run: +71 URLs; THIN 2 unchanged. Crawler reports only actionable issues; prior FLUFF count not comparable.
 - GSC: 942 rows excluding fragments; 6 page-2 rows on 3 pages. JA/DE pages edited MEN-4423; wait for 28-day result.
 - Low CTR: 4 rows (median 3.2%, ≥20 impressions). JA page edited MEN-4423; RU Malta 21 impressions too small for rewrite.
+
+## 2027-01-01 (MEN-4712)
+- GSC window 2026-12-01..12-28: `/en/blog/travel-year-in-review/` 204 impressions, 1 click, avg position 37.0.
+- Query baselines: `year in review travel` 56 impressions, avg position 24.1; `vacation recap` 43, 50.6; `trip recap` 42, 64.2.
+- Current SERP: annual roundups/templates for year-in-review; single-trip photo/story templates for vacation/trip recap. Sources checked: `tripmemo.app/blog/travel-year-in-review-private-december-dump`, `exposure-app.com/use-cases/travel-recap/`; 2027-01-01 recheck also found Travel Life annual template and Lovino/Animoto trip recap templates.
+- Edited EN title/H1/intro; annual and one-trip templates with labeled examples; contextual links from prompts and how-to-journal guides. Kept published URL and Year in Travel Pro/manual-entry wording.
+- Check 2027-01-30: page avg position and clicks against 37.0 and 1; inspect three query positions separately. Ranking lift unverified.
