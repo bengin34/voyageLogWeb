@@ -20,7 +20,7 @@ faq:
 
 # Scozia in primavera: Edimburgo o Glasgow, con un piano per la pioggia
 
-Per la Scozia in primavera, tra Edimburgo o Glasgow scegli una sola città e costruisci ogni giornata intorno a una visita al coperto che faresti volentieri anche con la pioggia. Edimburgo è adatta a una pausa centrata sul castello, con un centro storico raccolto. Glasgow a una pausa tra musei, con grandi collezioni gratuite e una città che non ha bisogno del bel tempo. Aggiungi al massimo una gita e decidi la mattina stessa se ha ancora senso.
+Per la Scozia in primavera, tra Edimburgo e Glasgow scegli una sola città e costruisci ogni giornata intorno a una visita al coperto che faresti volentieri anche con la pioggia. Edimburgo è adatta a una pausa centrata sul castello, con un centro storico raccolto. Glasgow a una pausa tra musei, con grandi collezioni gratuite e una città che non ha bisogno del bel tempo. Aggiungi al massimo una gita e decidi la mattina stessa se ha ancora senso.
 
 In primavera il tempo in Scozia può cambiare nell'arco di un giorno. Questa guida non lo prevede. Ti dà un modo per scegliere città, ritmo e riserva, così una mattina grigia cambia il percorso e non tutto il viaggio.
 

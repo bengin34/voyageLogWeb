@@ -20,7 +20,7 @@ faq:
 
 # Écosse au printemps : Édimbourg ou Glasgow, avec un plan pluie
 
-Pour l’Écosse au printemps, entre Édimbourg ou Glasgow, choisissez une seule ville et bâtissez chaque journée autour d’une visite à l’abri qui vous plairait même sous la pluie. Édimbourg convient à un séjour centré sur le château, avec un centre historique compact. Glasgow convient à un séjour de musées, avec de grandes collections gratuites et une ville qui n’a pas besoin de beau temps. Ajoutez au maximum une excursion, et décidez le matin même si elle a encore du sens.
+Pour l’Écosse au printemps, entre Édimbourg et Glasgow, choisissez une seule ville et bâtissez chaque journée autour d’une visite à l’abri qui vous plairait même sous la pluie. Édimbourg convient à un séjour centré sur le château, avec un centre historique compact. Glasgow convient à un séjour de musées, avec de grandes collections gratuites et une ville qui n’a pas besoin de beau temps. Ajoutez au maximum une excursion, et décidez le matin même si elle a encore du sens.
 
 La météo écossaise de printemps peut changer dans la journée. Ce guide ne la prédit pas. Il propose une façon de choisir la ville, le rythme et le repli pour qu’une matinée grise modifie le parcours et pas tout le voyage.
 

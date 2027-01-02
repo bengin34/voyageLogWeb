@@ -20,7 +20,7 @@ faq:
 
 # Norvège en été : Oslo ou Bergen pour un city break
 
-Pour la Norvège en été, entre Oslo ou Bergen, prenez Oslo si vous voulez plusieurs musées, un front de mer moderne et des îles du fjord juste à côté de la ville. Prenez Bergen si vous voulez une ville portuaire compacte, une colline accessible depuis le centre et des fjords à proximité. Les deux font une base unique pour trois à quatre jours, et aucune n’a besoin de l’autre.
+Pour la Norvège en été, entre Oslo et Bergen, prenez Oslo si vous voulez plusieurs musées, un front de mer moderne et des îles du fjord juste à côté de la ville. Prenez Bergen si vous voulez une ville portuaire compacte, une colline accessible depuis le centre et des fjords à proximité. Les deux font une base unique pour trois à quatre jours, et aucune n’a besoin de l’autre.
 
 Été ne veut pas dire temps sec. La pluie peut arriver à tout moment dans les deux villes, et il faut en particulier préparer Bergen avec elle. Le cadre ci-dessous est conçu pour qu’un matin mouillé change l’ordre de la journée, pas tout le séjour.
 

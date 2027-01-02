@@ -20,7 +20,7 @@ faq:
 
 # Chorwacja latem: Split, Zadar czy Dubrownik
 
-Planując, jak spędzić Chorwację latem, wybierz jedną bazę na wybrzeżu i od niej układaj dni. Split pasuje, jeśli chcesz żywego rzymskiego pałacu i promenady nad wodą. Zadar, jeśli wolisz spokojniejszą starówkę z morskimi instalacjami. Dubrownik, jeśli jedziesz dla murów obronnych, ale to on wymaga najwięcej planowania z powodu tłumów.
+Planując lato w Chorwacji, wybierz jedną bazę na wybrzeżu i od niej układaj dni. Split pasuje, jeśli chcesz żywego rzymskiego pałacu i promenady nad wodą. Zadar, jeśli wolisz spokojniejszą starówkę z morskimi instalacjami. Dubrownik, jeśli jedziesz dla murów obronnych, ale to on wymaga najwięcej planowania z powodu tłumów.
 
 Lato to w Chorwacji popularna pora, a upał dyktuje tempo dnia. Nie znajdziesz tu sztywnego programu, tylko sposób na wybór bazy i rytm, który sprawdza się, gdy jest gorąco i tłoczno.
 

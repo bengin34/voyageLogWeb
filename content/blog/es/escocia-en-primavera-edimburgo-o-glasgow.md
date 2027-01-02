@@ -20,7 +20,7 @@ faq:
 
 # Escocia en primavera: Edimburgo o Glasgow, con plan de lluvia
 
-Para visitar Escocia en primavera, entre Edimburgo o Glasgow, quédate con una sola ciudad y monta cada día sobre una visita a cubierto que disfrutarías incluso con lluvia. Edimburgo encaja con una escapada de castillo y centro histórico compacto. Glasgow, con una de museos, grandes colecciones gratuitas y una ciudad que no necesita buen tiempo para merecer la pena. Añade como mucho una excursión y decide esa misma mañana si sigue teniendo sentido.
+Para visitar Escocia en primavera, entre Edimburgo y Glasgow, quédate con una sola ciudad y monta cada día sobre una visita a cubierto que disfrutarías incluso con lluvia. Edimburgo encaja con una escapada de castillo y centro histórico compacto. Glasgow, con una de museos, grandes colecciones gratuitas y una ciudad que no necesita buen tiempo para merecer la pena. Añade como mucho una excursión y decide esa misma mañana si sigue teniendo sentido.
 
 El tiempo en primavera puede cambiar en un mismo día. Esta guía no lo predice: te ayuda a elegir ciudad, ritmo y alternativa para que una mañana gris cambie el recorrido y no todo el viaje. Es una propuesta, no una ruta probada ni un parte actual. Horarios, entradas y fechas de actividades cambian, así que confírmalos antes de reservar.
 
