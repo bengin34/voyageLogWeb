@@ -72,3 +72,12 @@
 - Current SERP: annual roundups/templates for year-in-review; single-trip photo/story templates for vacation/trip recap. Sources checked: `tripmemo.app/blog/travel-year-in-review-private-december-dump`, `exposure-app.com/use-cases/travel-recap/`; 2027-01-01 recheck also found Travel Life annual template and Lovino/Animoto trip recap templates.
 - Edited EN title/H1/intro; annual and one-trip templates with labeled examples; contextual links from prompts and how-to-journal guides. Kept published URL and Year in Travel Pro/manual-entry wording.
 - Check 2027-01-30: page avg position and clicks against 37.0 and 1; inspect three query positions separately. Ranking lift unverified.
+
+## 2027-01-02 (MEN-4729)
+- Crawl: 593 URLs. FATAL 0 · REVENUE 2 · FLUFF 0
+- GSC: 569 clicks · 16536 impr
+- Fixed: JA travel-journal how-to intro/H2/link; DE Swiss winter intro + inbound link from summer guide; RU Malta winter title/description
+- Left: 1) thin support/impressum (legal/contact); 2) E1 title experiment; 3) measure MEN-4423/4729 page edits
+- New vs last run: +13 URLs; THIN 2 unchanged. GSC window 2026-12-02..29.
+- Page-2: 6 rows on 4 pages (fragments excluded). Low CTR: 4 rows (median 3.5%, ≥20 impr); RU `мальта зимой` 33 impr, 0 clicks, pos 7.5.
+- Check 2027-01-30: GSC clicks on 3 pushed pages (JA how-to, DE Swiss winter, RU Malta).

@@ -2,7 +2,7 @@
 title: "Schweiz im Sommer: Luzern, Interlaken oder Lugano als Basis"
 description: "Schweiz im Sommer: Luzern, Interlaken oder Lugano als Standort, mit See und Bergen, Plan für trübe Tage und Checkliste, bevor du die Unterkunft buchst."
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-02
 lang: de
 key: switzerland-summer-base-guide
 faq:
@@ -23,6 +23,8 @@ faq:
 Für die Schweiz im Sommer wählst du eine Basis danach, welche Art von Tag du willst. Luzern verbindet Altstadt, großen See und unkomplizierte Bergausflüge. Interlaken liegt zwischen zwei Seen mit Eiger, Mönch und Jungfrau im Hintergrund. Lugano bietet Seeurlaub mit südlichem, wärmerem Gefühl im italienischsprachigen Teil. Für eine kurze Reise reicht einer dieser Orte.
 
 Der Fehler, den du vermeiden solltest: jede Nacht ein neues Hotel buchen, um berühmte Ausblicke abzuhaken. Die Wolken halten sich nicht an deinen Reiseplan. Ein fester Standort mit flexiblen Ausflügen gibt dir die bessere Chance, das zu sehen, wofür du gekommen bist. Die Vorschläge hier sind ein redaktionelles Gerüst, keine erprobte Route. Wir entwickeln VoyageLog, ein privates Reisetagebuch.
+
+Planst du dieselbe Reise in der kalten Jahreszeit, hilft dir der Vergleich [Schweiz im Winter ohne Ski](/de/blog/schweiz-im-winter-ohne-ski/) bei der Wahl zwischen Seestadt und Bergdorf.
 
 ## Luzern: erster Besuch mit viel Abwechslung
 
