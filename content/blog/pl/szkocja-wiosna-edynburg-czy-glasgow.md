@@ -20,7 +20,7 @@ faq:
 
 # Szkocja wiosną: Edynburg czy Glasgow i plan na deszcz
 
-Planując, jak zobaczyć, czym jest Szkocja wiosną, wybierz jedno miasto i każdy dzień oprzyj na punkcie pod dachem, który ucieszy cię także w deszczu. Edynburg pasuje na wyjazd wokół zamku i zwartego starego centrum. Glasgow na wyjazd muzealny, z dużymi darmowymi zbiorami i miastem, które nie potrzebuje pogody, żeby było warte wizyty. Dodaj najwyżej jeden opcjonalny wypad i dopiero rano zdecyduj, czy ma sens.
+Planując Szkocję wiosną, wybierz jedno miasto i każdy dzień oprzyj na punkcie pod dachem, który ucieszy cię także w deszczu. Edynburg pasuje na wyjazd wokół zamku i zwartego starego centrum. Glasgow na wyjazd muzealny, z dużymi darmowymi zbiorami i miastem, które nie potrzebuje pogody, żeby było warte wizyty. Dodaj najwyżej jeden opcjonalny wypad i dopiero rano zdecyduj, czy ma sens.
 
 Wiosenna pogoda w Szkocji potrafi zmienić się w ciągu dnia. Nie próbujemy jej przewidzieć. Pokazujemy, jak wybrać miasto, tempo i plan awaryjny, żeby szary poranek zmienił trasę, a nie cały wyjazd.
 

@@ -20,7 +20,7 @@ faq:
 
 # Włochy zimą: city break w Rzymie, Florencji czy Wenecji
 
-Na city break, który pokaże ci Włochy zimą, wybierz Rzym, jeśli chcesz największej różnorodności i najlepszej odporności na deszcz, Florencję, jeśli marzy ci się zwarty wyjazd muzealny, a Wenecję, jeśli godzisz się, że pogoda ukształtuje dzień. Zima to poza sezonem, co zwykle oznacza spokojniejszą atmosferę przy wielkich atrakcjach, choć nie pustki.
+Na city break, który pokaże ci Włochy zimą, wybierz Rzym, jeśli chcesz największej różnorodności i najlepszej odporności na deszcz, Florencję, jeśli marzy ci się zwarty wyjazd muzealny, a Wenecję, jeśli godzisz się, że pogoda ukształtuje dzień. Zima to czas poza sezonem, co zwykle oznacza spokojniejszą atmosferę przy wielkich atrakcjach, choć nie pustki.
 
 Żadne z tych miast nie jest złym wyborem. Pytanie brzmi, jak bardzo chcesz zależeć od nieba. Porównujemy je właśnie pod tym kątem i dla każdego podajemy plan działający także w szary, mokry dzień.
 

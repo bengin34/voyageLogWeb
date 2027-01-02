@@ -92,8 +92,8 @@ Merdiven ve asansör bilgisini okuyun. Birçok eski binanın girişi dar; bavull
 Kararı hızlandırmak için kendinize uyan cümleyi bulun.
 
 - **"Yağmurda da dolu dolu gezmek istiyorum."** Oslo. Büyük kapalı seçenekler daha fazla; hava planı daha az bozar.
-- **"Az yürüyüp çok mekân görmek değil, bir yeri sindirmek istiyorum."** Bergen. Merkez küçük, aynı sokaktan iki kez geçmek gezinin parçası.
-- **"Sanat ve müze benim için öncelik."** Oslo'da MUNCH bir gün başına yetecek bir durak; Bergen'de KODE sakin bir alternatif.
+- **"Çok mekân görmek değil, bir yeri sindirmek istiyorum."** Bergen. Merkez küçük, aynı sokaktan iki kez geçmek gezinin parçası.
+- **"Sanat ve müze benim için öncelik."** Oslo'da MUNCH başlı başına bir güne yetecek bir durak; Bergen'de KODE sakin bir alternatif.
 - **"Asıl hayalim fiyort."** Bergen. Yine de fiyort gününü kontrol etmeden ve esnek bilet almadan sabit saymayın.
 - **"Çocukla ya da büyüklerle geliyorum."** Hangi şehri seçerseniz seçin, konaklamanın ilk durağa uzaklığına ve merdivenlere göre karar verin.
 
