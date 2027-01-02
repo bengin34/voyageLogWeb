@@ -264,4 +264,4 @@ Plandaki açık konular bittiği için 5 yeni konu eklendi ve 14 dilde yayınlan
 
 Kaynak kontrolü (24 Aralık 2026, açılıp okunan sayfalar): italia.it (Roma, Floransa, Napoli); visitlisboa.com/en/places; backoffice.visitporto.travel/pt-PT/porto-in-1-day; myswitzerland.com (Luzern); interlaken.swiss/en; luganoregion.com/en; austria.info (Wolfgangsee); salzburg.info (top10, festival); visiticeland.com (June guide); safetravel.is (highland driving). Açılamayan: visitportugal.com (bot koruması), myswitzerland Interlaken/Lugano (406), innsbruck.info (403), visitalgarve.pt (içerik boş); Algarve ve Innsbruck yazıya alınmadı.
 
-Tamamlandı (MEN-4570): İtalya yaz rehberi 14 dilde. Sırada (açık): Hırvatistan yaz, Norveç yaz, İskoçya ilkbahar ve İtalya kış rehberlerinin (yalnız EN) 13 dile yerelleştirilmesi.
+Tamamlandı (MEN-4570): İtalya yaz rehberi 14 dilde. Tamamlandı (MEN-4740, 2 Ocak 2027): Hırvatistan yaz, Norveç yaz, İskoçya ilkbahar, İtalya kış ve Google Timeline alternatifi 14 dilde. Açık plan konusu kalmadı.
