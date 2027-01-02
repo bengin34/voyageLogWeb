@@ -104,6 +104,7 @@ export async function loadPosts() {
         slug,
         key: data.key ?? slug,
         title: data.title,
+        h1: data.h1 ?? data.title, // search title may differ from the on-page heading
         description: data.description,
         date: isoDate(data.date ?? Date.now()),
         updated: isoDate(data.updated ?? data.date ?? Date.now()),
@@ -411,7 +412,7 @@ function renderPost(post, posts, stylesheet) {
     ${renderHeader(post.lang, langLinks)}
     <main>
       <article class="post">
-        <h1>${escapeHtml(post.title)}</h1>
+        <h1>${escapeHtml(post.h1)}</h1>
         <p class="meta"><span>${escapeHtml(content.blog.byline)}</span><span>${escapeHtml(content.blog.updated)} <time datetime="${post.updated}">${formatDate(post.updated, post.lang)}</time></span><span>${post.minutes} ${escapeHtml(content.blog.readTime)}</span></p>
         ${renderToc(post)}
         ${body}

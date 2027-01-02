@@ -2,7 +2,7 @@
 title: "Schweiz im Winter ohne Ski: Seestadt oder Bergdorf wählen"
 description: "Schweiz im Winter ohne Ski: Zürich oder Luzern gegen ein Bergdorf abwägen, mit Sichttest am Morgen und einem guten Plan für Tage unter Wolken."
 date: 2026-11-28
-updated: 2026-11-28
+updated: 2027-01-02
 lang: de
 key: switzerland-winter
 faq:
@@ -20,7 +20,7 @@ faq:
 
 # Schweiz im Winter ohne Ski: Seestadt oder Bergdorf
 
-Für die Schweiz im Winter ohne Ski wohnst du in einer Seestadt wie Zürich oder Luzern, wenn du Möglichkeiten willst, die schlechtes Wetter überstehen. Wohne in einem Bergort wie Grindelwald, Wengen oder Zermatt, wenn Schneelandschaft und Ruhe der Grund für die Reise sind und du auch einen Tag genießen kannst, an dem die Gipfel verborgen bleiben.
+Winterurlaub in der Schweiz ohne Ski: Wähle eine Seestadt wie Zürich oder Luzern, wenn du bei Regen Museen und Wege am Wasser in Reichweite haben willst. Wähle ein Bergdorf wie Grindelwald, Wengen oder Zermatt, wenn du wegen der Landschaft und Ruhe reist und auch Tage ohne Gipfelblick einplanst.
 
 Das ist die ganze Entscheidung in Kürze. Die Stadt gibt dir Museen, alte Gassen und Abendessen in erreichbarer Nähe. Das Bergdorf gibt dir die Landschaft vor dem Fenster und weniger Möglichkeiten, einen grauen Tag zu füllen. Keine der beiden Reisen ist an sich besser. Sie scheitern auf verschiedene Art, also wähle das Risiko, mit dem du leben kannst.
 
