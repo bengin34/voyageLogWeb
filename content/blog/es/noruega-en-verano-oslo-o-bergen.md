@@ -20,7 +20,7 @@ faq:
 
 # Noruega en verano: Oslo o Bergen para una escapada urbana
 
-Para viajar a Noruega en verano, entre Oslo o Bergen, elige Oslo si quieres varios museos, un frente marítimo moderno e islas en el fiordo junto a la ciudad. Elige Bergen si buscas una ciudad portuaria compacta, una colina a la que subir desde el centro y fiordos cerca. Las dos funcionan como base única para tres o cuatro días y ninguna necesita a la otra.
+Para viajar a Noruega en verano, entre Oslo y Bergen, elige Oslo si quieres varios museos, un frente marítimo moderno e islas en el fiordo junto a la ciudad. Elige Bergen si buscas una ciudad portuaria compacta, una colina a la que subir desde el centro y fiordos cerca. Las dos funcionan como base única para tres o cuatro días y ninguna necesita a la otra.
 
 Verano no significa seco. Puede llover en cualquier momento en ambas, y en Bergen conviene contar con ello desde el principio. El plan de abajo está pensado para que una mañana de agua cambie el orden del día, no el viaje. Es una propuesta, no una ruta probada ni un parte de la situación actual. Días de apertura, barcos, trenes y excursiones cambian, así que confírmalos antes de reservar.
 
